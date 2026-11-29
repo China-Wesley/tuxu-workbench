@@ -95,7 +95,7 @@ def fixtures(work, run):
     stack = ExitStack()
     for name, replacement in [
         ("cli", cli), ("ensure_card_agents", fork), ("select_category", select_category), ("select", select),
-        ("service_key", lambda name: "fixture"), ("render", lambda spec, image, ops: (image, 0)),
+        ("service_key", lambda name: "fixture"), ("render", lambda spec, image, ops, *args, **kwargs: (image, 0)),
         ("checks", lambda *args: ([dict(id="L01", match=True)], {"provider": "fixture"})),
     ]:
         stack.enter_context(patch.object(work, name, replacement))

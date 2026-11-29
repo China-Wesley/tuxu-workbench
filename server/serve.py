@@ -17,7 +17,7 @@ import native_evaluation
 from catalog import dispatch as catalog_route
 from key_store import storage_status
 from layers import analyze
-from template_pages import save_pages
+from template_pages import edited_page, save_pages
 from providers import cli, connect_service, service_key, qwen
 from production import content_knowledge, skill
 from stage_settings import TEMPLATE_SKILL, binding
@@ -141,6 +141,9 @@ def template_rules(p, config_snapshot=...):
 
 def route(path,p):
     if path=="/api/production/draws":return submit(p,True)
+    if path=="/api/template/quality":
+        with db() as c:analysis=get(c,"analyses",p.get("analysisId"))
+        return edited_page(analysis,p,"","",{})["renderSpec"]["layerQuality"]
     if path=="/api/template/analyze":
         require(p.get("engine","codex") in ("local","codex"),"请选择本机 OCR 或 Codex 视觉识别")
         return analyze_material(p)

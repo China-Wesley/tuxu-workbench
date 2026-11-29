@@ -458,3 +458,4 @@ dialog::backdrop { background: rgb(17 29 48 / 44%); }
 #recognitionProgress ul{margin:4px 0 0;padding-left:18px;color:#983f32;overflow-wrap:anywhere}
 .template-page-picker [data-page-state=running]{color:var(--accent);font-weight:600}
 .template-page-picker [data-page-state=failed]{color:#983f32}
+.empty-plate-proof{display:block;max-width:100%;max-height:65vh;width:auto;height:auto;margin:0 auto;object-fit:contain}

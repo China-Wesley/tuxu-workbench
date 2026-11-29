@@ -90,7 +90,11 @@ def run():
         w.generate_card(job,draw,[])
         assert calls==[1,2,2] and drafts.call_count==2
     r=job["result"]
-    assert job["status"]=="review" and r["images"]==[p["image"] for p in r["pages"]] and r["image"]==r["images"][0]
+    # The image stub supplies solid colour for both display titles. Even a passing OCR
+    # receipt cannot verify the missing artwork. The replacement is visible for review.
+    assert job["status"]=="needs_info" and {i["field"] for i in r["layoutIssues"]}=={"L01","P2.L01"}
+    assert all(image_path(i["preview"]).is_file() for i in r["layoutIssues"])
+    assert r["images"]==[p["image"] for p in r["pages"]] and r["image"]==r["images"][0]
     assert len(set(r["images"]))==2 and [p["sourcePage"] for p in r["pages"]]==[2,0]
     assert [row["id"] for row in r["checks"]]==["L01","P2.L01"]
     assert all(image_path(ref).is_file() for ref in r["images"])

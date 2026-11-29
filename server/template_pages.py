@@ -2,6 +2,7 @@
 import re
 
 from layers import apply_layout
+from layer_quality import page_proof
 from store import get, require
 
 
@@ -50,7 +51,11 @@ def edited_page(analysis,item,cover,note,defaults):
                      customerField=str(o.get("customerField",""))[:150],maxChars=int(o.get("maxChars",layer["maxChars"])),
                      maxLines=int(o.get("maxLines",layer.get("maxLines",1))))
         require(0<layer["maxChars"]<=500 and 0<layer["maxLines"]<=50,"图层字数或行数无效")
-    apply_layout(spec,opts,removed)
+    source_issues=apply_layout(spec,opts,removed)
+    proof=page_proof(spec)
+    spec["layerQuality"]={k:proof[k] for k in ("version","blank","issues","correctedPixels")}
+    if source_issues:
+        spec["layerQuality"]["issues"]=[*proof["issues"],*(dict(i,reason="原位置 · "+i["reason"]) for i in source_issues)]
     return {"sourcePage":analysis["page"],"analysisId":analysis["id"],"renderSpec":spec,
             "replacementRules":{"cover":cover,"note":note},
             **{k:item.get(k,defaults.get(k)) for k in ("ruleSource","ruleSkill","ruleConfigVersion")}}
@@ -142,7 +147,8 @@ def assembled_result(items):
     for field,id_key in (("checks","id"),("missing","id"),("layoutIssues","field")):
         result[field]=[dict(row,**{id_key:layer_key(i,row[id_key])},page=i+1)
                        for i,page in enumerate(items) for row in page.get(field,[])]
-    result["typesetLayers"]=[layer_key(i,k) for i,page in enumerate(items) for k in page.get("typesetLayers",[])]
+    for field in ("typesetLayers","displayLayers"):
+        result[field]=[layer_key(i,k) for i,page in enumerate(items) for k in page.get(field,[])]
     result["outsideChangedPixels"]=sum(p.get("outsideChangedPixels",0) for p in items)
     result["sensitiveCheck"]=checked_pages([page["sensitiveCheck"] for page in items])
     return result

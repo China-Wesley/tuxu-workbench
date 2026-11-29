@@ -17,7 +17,7 @@ def check():
     import native_evaluation as evaluation
     import serve
     import workflow
-    from PIL import Image
+    from PIL import Image, ImageDraw
     from stage_settings import TEMPLATE_SKILL
     from store import DATA,Problem,db,get,init,png,put
 
@@ -134,7 +134,11 @@ def check():
     reviewed=route("runs/"+manual+"/review",dict(choice="tie",fieldChoices={"body":"tie"}))
     assert all(a["templateName"]=="共用数学模板" and len(a["skills"])==1
                and a["note"]["body"]=="版本 "+a["skills"][0]["version"] for a in reviewed["arms"])
-    images=[png(Image.new("RGB",(90,60),color)) for color in ("red","green","white")]
+    images=[]
+    for color in ("red","green","white"):
+        page_image=Image.new("RGB",(90,60),color)
+        ImageDraw.Draw(page_image).text((15,14),"Math",fill="black")
+        images.append(png(page_image))
     material=serve.material(dict(title="模板原文",body="共享原文",tags=["数学"],category="教育",sub="高中",images=images))
     template_case=route("cases",dict(type="template",materialId=material["id"],pages=[2,0]))
     assert template_case["pages"]==[2,0]

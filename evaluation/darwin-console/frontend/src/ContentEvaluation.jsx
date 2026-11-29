@@ -194,7 +194,7 @@ function IssueList({title,issues}){
     return dimensions[key]||key;
   }
   return <section className="pe-review-issues"><h4>{title} · {issues.length} 项</h4>
-    <ul>{issues.map(({field,reason},i)=><li key={field+i}><b>{fieldName(field)}</b> · {reason}</li>)}</ul>
+    <ul>{issues.map(({field,reason,preview},i)=><li key={field+i}><b>{fieldName(field)}</b> · {reason} {preview&&<a href={preview} target="_blank" rel="noopener">查看局部</a>}</li>)}</ul>
   </section>;
 }
 export function ReviewIssues({result}){

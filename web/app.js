@@ -547,7 +547,7 @@ function platePage(e){
  const saveLabel=e.order.length>1?"保存 "+e.order.length+" 页模板":e.saved?"保存修改":"保存入库";
  const actions=btn("backEditor",studioReturn()?"返回创作会话":"返回"+(e.saved?"模板库":"上一步"),"small")+btn("aiRules","AI 起草规则","small")+(pending?batchButton(e):"")+btn("saveTemplate",saveLabel,e.saved?"":"primary",e.order.length&&!pending&&!e.batch?"":"disabled")+(e.saved?btn("useTemplate","使用模板","primary",idAttr(e.saved.id)):"");
  return `<p id="templateSaveStatus" role="status" hidden></p><div class="plate-workspace">${templateHeader(e,actions)}${e.saved?"":wizardSteps(2)}${pagePicker(e)}${progressPanel(e)}
- <div class="plate-columns"><section class="plate-panel cover-panel"><div class="plate-bar"><h2>${e.order.indexOf(e.page)===0?"封面":"内页"} · 原图 ${e.page+1}</h2><small id="layerCount">${s.layers.filter(l=>l.replaceable).length} 层可替换 / 共 ${s.layers.length} 层</small>${btn("replay","分层 HTML","quiet small")}</div>
+ <div class="plate-columns"><section class="plate-panel cover-panel"><div class="plate-bar"><h2>${e.order.indexOf(e.page)===0?"封面":"内页"} · 原图 ${e.page+1}</h2><small id="layerCount">${s.layers.filter(l=>l.replaceable).length} 层可替换 / 共 ${s.layers.length} 层</small>${btn("emptyPlate","空字底图","quiet small")}${btn("replay","分层 HTML","quiet small")}</div>
  <div class="plate-inspector"><div class="plate-preview"><div class="inspect-heading"><b>图片预览</b><div class="switches">${switchButton("coverMode","layers","图层",e.view)+switchButton("coverMode","original","原图",e.view)}</div></div>${plateCanvas(e)}</div><div class="layer-pane"><div class="inspect-heading"><b>图层 <small>${s.layers.length}</small></b><small>可替换</small></div><div class="plate-layerlist">${layerList(e)}</div><div class="layer-foot">${btn("drawLayer",e.drawing?"取消框选":"＋ 框选图层","small quiet")}${l?btn("deleteLayer","删除图层","small delete-layer",idAttr(l.id)):""}${e.undoLayers.length?btn("undoLayer","撤销删除","small quiet"):""}</div></div></div>
  ${layerProperties(l)}${ruleBlock(e,true)}</section>${notePanel(e)}</div>${plateSettings(e)}</div>`;
 }
@@ -1299,7 +1299,7 @@ function proofStatus(j){
 }
 function reviewIssueList(j){
  const field=key=>({title:"标题",body:"正文",tags:"标签"})[key]||(/^tag-\d+$/.test(key)?"标签 "+(Number(key.slice(4))+1):key);
- const issues=(label,items)=>items?.length?'<section class="review-issues"><b>'+label+'</b><ul>'+items.map(x=>"<li>"+esc(field(x.field))+" · "+esc(x.reason)+"</li>").join("")+"</ul></section>":"";
+ const issues=(label,items)=>items?.length?'<section class="review-issues"><b>'+label+'</b><ul>'+items.map(x=>`<li>${esc(field(x.field))} · ${esc(x.reason)}${x.preview?`　<a href="${esc(x.preview)}" target="_blank" rel="noopener">查看局部</a>`:""}</li>`).join("")+"</ul></section>":"";
  const repair=j.result?.sensitiveRepair;
  const report=repair?.layers?.length?"<p>成图文字重排 · "+esc(repair.layers.join("、"))+" · 复查"+esc(repair.status)+"</p>":"";
  return issues("文稿待复核",j.plan?.reviewIssues)+issues("图层排版待复核",j.result?.layoutIssues)+report;
@@ -1487,6 +1487,13 @@ async function action(a,id,node){
  if(a==="undoLayer")return undoEditorLayer();
  if(a==="layerEye"){syncEditor();editor.view="layers";if(editor.hidden.has(id))editor.hidden.delete(id);else editor.hidden.add(id);return repaintPlate()}
  if(a==="coverMode"||a==="noteMode"){syncEditor();editor[a==="coverMode"?"view":"noteView"]=id;editor.drawing=false;return repaintPlate()}
+ if(a==="emptyPlate"){
+  syncEditor();const current=editor,page=current.page,locationKey=location.hash;
+  const q=await templateApi("quality",pageSaveInput(current));
+  if(editor!==current||page!==current.page||location.hash!==locationKey)return;
+  const findings=q.issues.length?`<ul>${q.issues.map(i=>`<li>${esc(i.field)} · ${esc(i.reason)}</li>`).join("")}</ul>`:"<p>空字底图检查通过</p>";
+  return modal("空字底图 · 第 "+(current.order.indexOf(page)+1)+" 页",findings+`<a href="${esc(q.blank)}" target="_blank" rel="noopener">${img(q.blank,"移除可替换文字后的底图，点击查看原尺寸","empty-plate-proof")}</a>`);
+ }
  if(a==="drawLayer"){syncEditor();editor.view="layers";editor.drawing=!editor.drawing;if(editor.drawing)flash("在封面上拖动，框选要拆出的区域");return repaintPlate()}
  if(a==="confirmBox"){
   if(!val("boxText"))throw Error("请输入原字或素材名称");

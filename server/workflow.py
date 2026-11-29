@@ -613,12 +613,10 @@ def produce(j, *, select_only=False):
 
 
 def typeset_cover(j, spec, ops, layers):
-    unfit=[]
-    image,diff=render(spec,j["imageReceipt"]["image"],ops,layers,unfit=unfit)
+    quality={}
+    image,diff=render(spec,j["imageReceipt"]["image"],ops,layers,report=quality)
     verification,receipt=checks(spec,image,ops)
-    return dict(image=image,outsideChangedPixels=diff,checks=verification,ocr=receipt,
-                typesetLayers=[key for key in layers if key not in unfit],
-                layoutIssues=[{"field":key,"reason":"文字排版超出图层区域，保留制图结果供复核"} for key in unfit])
+    return dict(image=image,outsideChangedPixels=diff,checks=verification,ocr=receipt,**quality)
 
 
 def finish_sensitive_check(j,customer,spec,ops,persist=None):
@@ -669,15 +667,12 @@ def render_card_page(j,d,page_number,total,persist):
         persist(j,"finishing")
     if "result" not in j:
         persist(j,"finishing")
-        ref,diff=render(spec,j["imageReceipt"]["image"],ops)
-        review,ocr_receipt=checks(spec,ref,ops)
-        mismatches={r["id"] for r in review if r["match"] is False}
-        typeset=[l["id"] for l in spec["layers"] if ops[l["id"]]["action"]=="text"
-                 and (l["id"] in mismatches or l["height"]<=24)]
-        j["result"]={"typesetLayers":[],"image":ref,"outsideChangedPixels":diff,"checks":review,"ocr":ocr_receipt,"generationThread":j["imageReceipt"]["threadId"],
+        composed=typeset_cover(j,spec,ops,[])
+        mismatches={r["id"] for r in composed["checks"] if r["match"] is False}
+        retry=[key for key in composed.get("displayLayers",[]) if key in mismatches]
+        if retry:composed=typeset_cover(j,spec,ops,retry)
+        j["result"]={**composed,"generationThread":j["imageReceipt"]["threadId"],
                      "missing":[o for o in ops.values() if o["action"] in ("needsInfo","needsAsset")]}
-        if typeset:
-            j["result"].update(typeset_cover(j,spec,ops,typeset))
         persist(j,"finishing")
     finish_sensitive_check(j,d["customer"],spec,ops,persist)
 

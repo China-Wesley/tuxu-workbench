@@ -167,13 +167,14 @@ def execute(key, analyze, rules, save_template):
         template=save_template(dict(kind="templates",item=item),evaluation_material=material)
         specs=[p["renderSpec"] for p in template.get("pages",[])] or [template["renderSpec"]]
         checks={"保留素材原文":all(all(spec["note"][k]==material[k] for k in ("title","body","tags")) for spec in specs),
+                "空字底图通过检查":all(not spec["layerQuality"]["issues"] for spec in specs),
                 "所选页面齐全":len(specs)==len(page_numbers),
                 "图层回放与原图一致":all(spec["replayChangedPixels"]==0 for spec in specs),
                 "包含可替换图层":all(any(l["replaceable"] for l in spec["layers"]) for spec in specs),
                 "两份替换规则齐全":bool(shared_note) and all(p["replacementRules"]["cover"] for p in pages),
                 "规则中的图层引用有效":all(TEMPLATE_LAYER_REF.search(p["replacementRules"]["cover"]+(" "+shared_note if i==0 else ""))
                                       for i,p in enumerate(pages))}
-        update(key, stage="review", progress="等待评审", product=template, checks=checks)
+        update(key, stage="review" if checks["空字底图通过检查"] else "needs_info", progress="等待评审", product=template, checks=checks)
     except Exception as exc:
         update(key, stage="failed", progress="执行失败", error=str(exc)[:1000])
 

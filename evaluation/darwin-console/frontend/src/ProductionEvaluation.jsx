@@ -195,6 +195,9 @@ export function ProductionRun({id,act}){
       <div><h3>{(r.note||spec.note).title}</h3><p>{(r.note||spec.note).body}</p><small>{(r.note||spec.note).tags.map(t=>"#"+t).join(" ")}</small></div>
     </div>}
     {spec&&<><details><summary>图层（{spec.layers.length}）</summary><ul>{spec.layers.map(l=><li key={l.id}>{l.id} · {l.text} · ({l.x}, {l.y}) · {l.width} × {l.height}</li>)}</ul></details>
+      {spec.layerQuality&&<details><summary>空字底图 · {spec.layerQuality.issues.length?spec.layerQuality.issues.length+" 项待复核":"检查通过"}</summary>
+        <a href={spec.layerQuality.blank} target="_blank" rel="noopener">查看原尺寸底图</a>
+        {spec.layerQuality.issues.map(i=><p key={i.field+i.reason}>{i.field} · {i.reason}</p>)}</details>}
       <h3>图片替换要求</h3><p className="native-brief">{page.replacementRules.cover}</p>
       <h3>笔记替换要求</h3><p className="native-brief">{r.product.replacementRules.note}</p></>}
     <ReviewIssues result={r}/>

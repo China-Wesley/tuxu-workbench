@@ -36,7 +36,7 @@ class CatalogHandler(BaseHTTPRequestHandler):
                 from serve import save
                 require(data.get("kind")=="templates","仅支持保存模板")
                 return self.send(200,save(data))
-            if self.path=='/api/template/analyze':
+            if self.path in ('/api/template/analyze','/api/template/quality'):
                 from serve import route
                 return self.send(200,route(self.path,data))
             self.send(200,dispatch(self.path,data))

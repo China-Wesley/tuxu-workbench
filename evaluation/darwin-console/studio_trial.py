@@ -189,7 +189,7 @@ def generate_card(loc, fixed, arm, slot):
     with filelock(root / "worker.lock"):
         with db() as c:
             j = job(c, jid)
-        if j["status"] == "review" and (root / "proof.json").is_file():
+        if j["status"] in ("review","needs_info") and (root / "proof.json").is_file():
             return
         t = fixed["template"]
         spec = t["renderSpec"]
@@ -312,7 +312,8 @@ def generate_card(loc, fixed, arm, slot):
                 task="image:" + jid,
             )
             save_job(j, "finishing")
-        result, changed = render(spec, j["imageReceipt"]["image"], ops)
+        quality={}
+        result, changed = render(spec, j["imageReceipt"]["image"], ops, report=quality)
         tested, ocr = checks(spec, result, ops)
         actual = image_path(result)
         need(
@@ -326,6 +327,7 @@ def generate_card(loc, fixed, arm, slot):
             ocr=ocr,
             generationThread=j["imageReceipt"]["threadId"],
             missing=[],
+            **quality,
         )
         shutil.copyfile(actual, root / "cover.png")
         save(root / "note.json", j["plan"]["note"])
@@ -338,9 +340,10 @@ def generate_card(loc, fixed, arm, slot):
                 outsideChangedPixels=changed,
                 checks=tested,
                 ocr=ocr,
+                **quality,
             ),
         )
-        save_job(j, "review")
+        save_job(j, "needs_info" if quality["layoutIssues"] or any(r["match"] is not True for r in tested) else "review")
         print("卡片完成", arm, slot + 1, actual.stem[:12], flush=True)
 
 
