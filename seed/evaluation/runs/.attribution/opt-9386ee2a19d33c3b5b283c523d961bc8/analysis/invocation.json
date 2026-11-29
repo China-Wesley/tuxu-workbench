@@ -1,0 +1,13 @@
+{
+  "workdir": "/var/folders/p_/w2mlbcsx2q384s8t4vtdyl6r0000gn/T/tmp_xv9oidv",
+  "requested_model": "default",
+  "images": [
+    "9232278522b1abfd063ace9ddeb4df8b603a11df892bed73169e435da539be0c.png",
+    "2fadc56947a8c178ea6f9074f6f131c7a55f75a0373525de77076e737cd3dfdd.png",
+    "bed86fea3b51986b3be96b50c07cbb45cde1b610209d696baf1cc9aa043830c9.png",
+    "0cf4c401543ef7875bfe847903a330233ffdf1a5c6386c170bdf74b50884c94c.png",
+    "3fab6b0ccc5756da5951cf8b90c6a8af8feb60840fef91b7d9a8569784802118.png",
+    "355264795b976d2fc22841e67de607407434f5a27a76a8369d7819f22248efa9.png"
+  ],
+  "sandbox": "read-only"
+}

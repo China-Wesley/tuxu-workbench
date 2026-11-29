@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "A": {"type": "string"},
+    "B": {"type": "string"},
+    "C": {"type": "string"}
+  },
+  "required": ["A", "B", "C"],
+  "additionalProperties": false
+}

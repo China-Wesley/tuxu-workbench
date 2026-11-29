@@ -1,0 +1,33 @@
+{
+  "expected_hashes": {
+    ".raw/xhs/src-69f3cca1534b4833a8b241d1596ec44d.md": null,
+    "wiki/meta/xhs-sources/src-69f3cca1534b4833a8b241d1596ec44d.json": null,
+    "wiki/xhs/inner/drawer-depth-measurement.md": null,
+    "wiki/xhs/xhs-playbook.md": "2ddb38900d4ac06761cfc2a8a44bec7b379c80105a4e85b28e4224655734a716"
+  },
+  "operation_id": "xhs-1a237daeea4a4500a270725d5a21cf22",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction.v1",
+  "writes": [
+    {
+      "content": "以下是自编验收材料。\n拍抽屉可用深度的测量步骤时，把尺子的起点和抽屉前沿画在同一张内页里，让读者看清从哪里开始量。\n这条建议适用于展示抽屉测量步骤的内页。",
+      "mode": "create",
+      "path": ".raw/xhs/src-69f3cca1534b4833a8b241d1596ec44d.md"
+    },
+    {
+      "content": "{\n  \"id\": \"src-69f3cca1534b4833a8b241d1596ec44d\",\n  \"title\": \"合成验收材料 · 书桌测量试读\",\n  \"locator\": \"本机自编验收记录，第 2 行\",\n  \"material\": \"以下是自编验收材料。\\n拍抽屉可用深度的测量步骤时，把尺子的起点和抽屉前沿画在同一张内页里，让读者看清从哪里开始量。\\n这条建议适用于展示抽屉测量步骤的内页。\"\n}",
+      "mode": "create",
+      "path": "wiki/meta/xhs-sources/src-69f3cca1534b4833a8b241d1596ec44d.json"
+    },
+    {
+      "content": "---\nid: \"drawer-depth-measurement\"\ntype: \"concept\"\ntitle: \"拍抽屉可用深度的测量步骤\"\npublish_to: \"xhs\"\nstatus: \"active\"\nstage: \"inner\"\ntags: [\"抽屉\", \"测量步骤\", \"内页\"]\nevidence: [\"src-69f3cca1534b4833a8b241d1596ec44d\"]\n---\n拍抽屉可用深度的测量步骤时，把尺子的起点和抽屉前沿画在同一张内页里，让读者看清从哪里开始量。\n",
+      "mode": "create",
+      "path": "wiki/xhs/inner/drawer-depth-measurement.md"
+    },
+    {
+      "content": "# 小红书图文方法\n\n<!-- xhs-console:notes:start -->\n- [[cover-object]]\n- [[drawer-depth-measurement]]\n<!-- xhs-console:notes:end -->\n",
+      "mode": "replace",
+      "path": "wiki/xhs/xhs-playbook.md"
+    }
+  ]
+}

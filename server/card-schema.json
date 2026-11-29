@@ -1,0 +1,1 @@
+{"type":"object","additionalProperties":false,"required":["action","card","focus"],"properties":{"action":{"type":"string","enum":["prepare_card"]},"card":{"type":"string","enum":["A","B","C"]},"focus":{"type":"string"}}}

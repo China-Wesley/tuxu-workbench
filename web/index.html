@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#192b42">
+  <title>图序 · 本地创作工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <aside id="sidebar">
+    <a class="brand" href="#materials" aria-label="图序 · 素材库">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="brand-name"><strong>图序</strong><small>图文创作工作台</small></span>
+    </a>
+    <button id="closeNav" type="button" aria-label="关闭主菜单">×</button>
+    <nav aria-label="主菜单" id="nav"></nav>
+    <button class="engine-link" data-action="engines" title="工作区连接设置"><i></i><span>工作区连接设置</span></button>
+  </aside>
+  <main id="workspace">
+    <header class="workspace-bar">
+      <button type="button" id="toggleNav" aria-controls="sidebar" aria-expanded="true" aria-label="收起主菜单" title="收起主菜单"><span aria-hidden="true"></span></button>
+      <nav class="breadcrumb" aria-label="面包屑"><span>工作台</span><b aria-hidden="true">/</b><span id="crumb"></span></nav>
+      <span class="online"><i></i> 本地工作区</span>
+    </header>
+    <div id="view" aria-live="polite"></div>
+  </main>
+  <dialog id="navDrawer" aria-label="主菜单"></dialog>
+  <dialog id="modal" aria-labelledby="dialogTitle"><div id="modalBody"></div></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>

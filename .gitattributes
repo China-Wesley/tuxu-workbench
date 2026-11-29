@@ -1,0 +1,8 @@
+# The shipped seed and versioned skills are verified by their exact byte hashes.
+* -text
+*.sh text eol=lf
+*.sqlite3 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

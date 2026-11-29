@@ -1,0 +1,54 @@
+[
+  {
+    "id": "config-1e2ebb4d2b5b0a24af05c0281bb5c6431326ef30cbaee8a94d6d82ec63275256",
+    "number": 1,
+    "parent": null,
+    "created": "2026-11-28T16:17:20+00:00",
+    "note": "本地评测基线",
+    "config": {
+      "stage": "content",
+      "provider": "codex",
+      "model": "default",
+      "skill_id": "skill-76ba99f6747074e769d945ea0da9fc2c7d2fc8b157bf6ed747bde2ec377ca239"
+    }
+  },
+  {
+    "id": "config-eaa598bfe196ee021057ecb16e59b5c0a374eb43c2c42e5e4ec12e57dda701bf",
+    "number": 2,
+    "parent": "config-1e2ebb4d2b5b0a24af05c0281bb5c6431326ef30cbaee8a94d6d82ec63275256",
+    "created": "2026-11-28T16:17:20+00:00",
+    "note": "同一模型配置，使用知识版 Skill",
+    "config": {
+      "stage": "content",
+      "provider": "codex",
+      "model": "default",
+      "skill_id": "skill-082291186d44b732ff950e481f09035029b23990b1dea2603cb24b6ae4fbe2d6"
+    }
+  },
+  {
+    "id": "config-abff3f22a09fe712ced0688fc48ea88f062a1be93474c0556eda36c879b21aad",
+    "number": 3,
+    "parent": "config-eaa598bfe196ee021057ecb16e59b5c0a374eb43c2c42e5e4ec12e57dda701bf",
+    "created": "2026-11-28T16:30:01+00:00",
+    "note": "工作台单卡备稿与审稿 · 百炼",
+    "config": {
+      "stage": "content",
+      "provider": "bailian",
+      "model": "qwen-plus",
+      "skill_id": "skill-3520ce8193d84f38feef6ce7b505b0ea9490648a13310d7bce8fcd8d7593cfea"
+    }
+  },
+  {
+    "id": "config-dc71e4191cfe5e4670968e6ebc629acbe790bb26541cdee0e9e6226729ef5c99",
+    "number": 4,
+    "parent": "config-abff3f22a09fe712ced0688fc48ea88f062a1be93474c0556eda36c879b21aad",
+    "created": "2026-11-29T06:12:54+00:00",
+    "note": "工作台单卡备稿与审稿 · 百炼",
+    "config": {
+      "stage": "content",
+      "provider": "bailian",
+      "model": "qwen-plus",
+      "skill_id": "skill-1c71ab240a13ae2129fac3a83a14f60ca6f463653438bde26f379c05b69bc762"
+    }
+  }
+]

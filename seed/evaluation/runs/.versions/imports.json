@@ -1,0 +1,199 @@
+{
+  "skills": [
+    {
+      "id": "skill-76ba99f6747074e769d945ea0da9fc2c7d2fc8b157bf6ed747bde2ec377ca239",
+      "number": 1,
+      "parent": null,
+      "source_run": null,
+      "note": "基础创作",
+      "created": "2026-11-28T13:29:37+00:00"
+    },
+    {
+      "id": "skill-082291186d44b732ff950e481f09035029b23990b1dea2603cb24b6ae4fbe2d6",
+      "number": 2,
+      "parent": "skill-76ba99f6747074e769d945ea0da9fc2c7d2fc8b157bf6ed747bde2ec377ca239",
+      "source_run": null,
+      "note": "加入已发布知识的分环节召回",
+      "created": "2026-11-28T13:29:37+00:00"
+    },
+    {
+      "id": "skill-3fd4ed45803864c0e81bffdcb2fa0992c55495cb535012750b223bdae170df45",
+      "number": 3,
+      "parent": null,
+      "source_run": null,
+      "note": "工作台原生 Skill · tuxu-produce-content",
+      "created": "2026-11-28T16:30:01+00:00"
+    },
+    {
+      "id": "skill-3520ce8193d84f38feef6ce7b505b0ea9490648a13310d7bce8fcd8d7593cfea",
+      "number": 4,
+      "parent": null,
+      "source_run": null,
+      "note": "工作台原生 Skill · tuxu-render-note",
+      "created": "2026-11-28T16:30:01+00:00"
+    },
+    {
+      "id": "skill-a26955137fce79b8a1fadbce4199381645f0d28180d89a6dc3321a93c04aa21f",
+      "number": 5,
+      "parent": "skill-3fd4ed45803864c0e81bffdcb2fa0992c55495cb535012750b223bdae170df45",
+      "source_run": null,
+      "note": "选类目前先过滤可用模板并排除客户自己的源笔记",
+      "created": "2026-11-28T17:00:01+00:00"
+    },
+    {
+      "id": "skill-ef37cec02c0ce0b9046c845df07a862dd6ded8af08dfac22d4f174c3c47c2bb3",
+      "number": 6,
+      "parent": null,
+      "source_run": null,
+      "name": "tuxu-produce-template",
+      "note": "工作台原生 Skill · tuxu-produce-template",
+      "created": "2026-11-29T04:42:24+00:00"
+    },
+    {
+      "id": "skill-e06fbe2b6574170ca99435012394e50add614f3c22eb4252bfc8e76c5952fdeb",
+      "number": 7,
+      "parent": null,
+      "source_run": null,
+      "name": "tuxu-select-template",
+      "note": "工作台原生 Skill · tuxu-select-template",
+      "created": "2026-11-29T05:22:56+00:00"
+    },
+    {
+      "id": "skill-588a30cdac36d717cd554509f4cc02b4da0167b9d92f1782ec336e47d63ec403",
+      "number": 8,
+      "parent": "skill-a26955137fce79b8a1fadbce4199381645f0d28180d89a6dc3321a93c04aa21f",
+      "source_run": null,
+      "name": "tuxu-produce-content",
+      "note": "编排调用 Jev 选模 Skill，选定模板后进入单卡生成",
+      "created": "2026-11-29T05:35:44+00:00"
+    },
+    {
+      "id": "skill-1c71ab240a13ae2129fac3a83a14f60ca6f463653438bde26f379c05b69bc762",
+      "number": 9,
+      "parent": "skill-3520ce8193d84f38feef6ce7b505b0ea9490648a13310d7bce8fcd8d7593cfea",
+      "source_run": null,
+      "name": "tuxu-render-note",
+      "note": "工作台原生 Skill · tuxu-render-note",
+      "created": "2026-11-29T06:12:54+00:00"
+    },
+    {
+      "id": "skill-163c5f1d3b320b688aadd56ee67abc35e855ef6b620c08e9de593cce4a827d80",
+      "number": 10,
+      "parent": "skill-ef37cec02c0ce0b9046c845df07a862dd6ded8af08dfac22d4f174c3c47c2bb3",
+      "source_run": null,
+      "name": "tuxu-produce-template",
+      "note": "工作台原生 Skill · tuxu-produce-template",
+      "created": "2026-11-29T06:20:59+00:00"
+    },
+    {
+      "id": "skill-5bc0a19fec81cc551b2d81aac7cc2ca3db516edcb4cd0d284de8ab31ceb56bc1",
+      "number": 11,
+      "parent": "skill-588a30cdac36d717cd554509f4cc02b4da0167b9d92f1782ec336e47d63ec403",
+      "source_run": null,
+      "name": "tuxu-produce-content",
+      "note": "工作台原生 Skill · tuxu-produce-content",
+      "created": "2026-11-29T06:44:58+00:00"
+    },
+    {
+      "id": "skill-f70cdc86fc64e396c995a34767be8e7bde3f11e1267c5b5f5e84ddae3993413b",
+      "number": 12,
+      "parent": "skill-e06fbe2b6574170ca99435012394e50add614f3c22eb4252bfc8e76c5952fdeb",
+      "source_run": null,
+      "name": "tuxu-select-template",
+      "note": "工作台原生 Skill · tuxu-select-template",
+      "created": "2026-11-29T06:44:58+00:00"
+    },
+    {
+      "id": "skill-57d930036fb26c218b950c186340d7366d2b464942b190ce27099f14d37a1289",
+      "number": 13,
+      "parent": "skill-1c71ab240a13ae2129fac3a83a14f60ca6f463653438bde26f379c05b69bc762",
+      "source_run": null,
+      "name": "tuxu-render-note",
+      "note": "工作台原生 Skill · tuxu-render-note",
+      "created": "2026-11-29T06:44:58+00:00"
+    },
+    {
+      "id": "skill-04f8597f2c4d5826353849d659c560a2f6f46d4bb2afd111f60a458719ab32e0",
+      "number": 14,
+      "parent": "skill-163c5f1d3b320b688aadd56ee67abc35e855ef6b620c08e9de593cce4a827d80",
+      "source_run": null,
+      "name": "tuxu-produce-template",
+      "note": "工作台原生 Skill · tuxu-produce-template",
+      "created": "2026-11-29T06:44:59+00:00"
+    },
+    {
+      "id": "skill-7ea918e0ace73c3b788070538b8056c8b06db0b0e1c89d6cd5d12450ebad9271",
+      "number": 15,
+      "parent": "skill-5bc0a19fec81cc551b2d81aac7cc2ca3db516edcb4cd0d284de8ab31ceb56bc1",
+      "source_run": null,
+      "name": "tuxu-produce-content",
+      "note": "工作台原生 Skill · tuxu-produce-content",
+      "created": "2026-11-29T07:03:58+00:00"
+    },
+    {
+      "id": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b",
+      "number": 16,
+      "parent": "skill-f70cdc86fc64e396c995a34767be8e7bde3f11e1267c5b5f5e84ddae3993413b",
+      "source_run": null,
+      "name": "tuxu-select-template",
+      "note": "工作台原生 Skill · tuxu-select-template",
+      "created": "2026-11-29T07:03:58+00:00"
+    },
+    {
+      "id": "skill-d967b63461c1e6b01591651303d8e1905605c3ae805e1082d3d8d451b9a427d0",
+      "number": 17,
+      "parent": "skill-04f8597f2c4d5826353849d659c560a2f6f46d4bb2afd111f60a458719ab32e0",
+      "source_run": null,
+      "name": "tuxu-produce-template",
+      "note": "工作台原生 Skill · tuxu-produce-template",
+      "created": "2026-11-29T07:03:59+00:00"
+    },
+    {
+      "id": "skill-37ba2dfad9a21ec3e1c5f0649fe16e949acc0f6d4cf7f9f2c5bb3028ae50d09f",
+      "number": 18,
+      "parent": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b",
+      "source_run": "opt-9386ee2a19d33c3b5b283c523d961bc8",
+      "name": "tuxu-select-template",
+      "note": "评测归因 · 给选模加入逐页可行性判断。两组方向均要求呈现同题条件对照，所选模板分别以完整排期和具名师资为核心，成品未把关键对照转为可读图示或分步文字。",
+      "created": "2026-11-29T07:15:29+00:00"
+    },
+    {
+      "id": "skill-7fd2f77d40699c3078df71cdf5a713dcdac15dc19e23b3bddcb52023f0c2cc77",
+      "number": 19,
+      "parent": "skill-57d930036fb26c218b950c186340d7366d2b464942b190ce27099f14d37a1289",
+      "source_run": "opt-9386ee2a19d33c3b5b283c523d961bc8",
+      "name": "tuxu-render-note",
+      "note": "评测归因 · 制图前按字段完成事实、用词和版式验收。多轮定向修订仍留下已知的禁词、不实活动口径和超限字段。",
+      "created": "2026-11-29T07:15:29+00:00"
+    },
+    {
+      "id": "skill-ae7b182d11175daa9ef84694035b83f2b374df5b1d98a39db331f1ad04fde5c0",
+      "number": 20,
+      "parent": "skill-7ea918e0ace73c3b788070538b8056c8b06db0b0e1c89d6cd5d12450ebad9271",
+      "source_run": null,
+      "name": "tuxu-produce-content",
+      "note": "工作台原生 Skill · tuxu-produce-content",
+      "created": "2026-11-29T08:06:59+00:00"
+    }
+  ],
+  "judges": [
+    {
+      "id": "judge-d864d9020af3e36faa962c4c54c4c5d9fb3b907a45dc39af4f6fcc9a21338618",
+      "number": 1,
+      "parent": null,
+      "source_run": null,
+      "note": "默认盲评规则",
+      "created": "2026-11-28T13:29:37+00:00"
+    },
+    {
+      "id": "judge-d27dca098226cb5de4f4bb95bf4f532bb033d44b58f2afa66220a70eac4c303a",
+      "number": 2,
+      "parent": "judge-d864d9020af3e36faa962c4c54c4c5d9fb3b907a45dc39af4f6fcc9a21338618",
+      "source_run": "28dfc7589b79413c96464eaeabfb5c27",
+      "note": "原任务所附 recall.json 的 sources 收录了评委判为无法核实的两条原文。OPS-DEMO 写明遮住标题后要能认出抽屉和尺子，两者在 A-01 均可见。src-69f3cca1534b4833a8b241d1596ec44d 要求尺子起点与抽屉前沿同页，A-02 的「0」就在标为「前沿」的内侧。按同一标准核对 B，B-02 的橙色双向箭头与其创作依据相符，但正文首段称该页画有平放和竖放的尺子，与实图不符。",
+      "created": "2026-11-28T14:02:29+00:00"
+    }
+  ],
+  "default_skill": "skill-76ba99f6747074e769d945ea0da9fc2c7d2fc8b157bf6ed747bde2ec377ca239",
+  "default_judge": "judge-d864d9020af3e36faa962c4c54c4c5d9fb3b907a45dc39af4f6fcc9a21338618"
+}

@@ -1,0 +1,27 @@
+{
+  "approval_sha256": "88cb5929bda445eb4bc90b19562f6a09e951ced6089a2cd60ad98f48f92ebc9a",
+  "bundle_sha256": "2a09c6349fb2010aff5a0eaaec18c03454b4b2103ce9ea7548f819d1e30a8c6b",
+  "changed_paths": [
+    ".raw/xhs/src-69f3cca1534b4833a8b241d1596ec44d.md",
+    "wiki/meta/xhs-sources/src-69f3cca1534b4833a8b241d1596ec44d.json",
+    "wiki/xhs/inner/drawer-depth-measurement.md",
+    "wiki/xhs/xhs-playbook.md"
+  ],
+  "expanded_bundle_sha256": "2a09c6349fb2010aff5a0eaaec18c03454b4b2103ce9ea7548f819d1e30a8c6b",
+  "hashes": {
+    ".raw/xhs/src-69f3cca1534b4833a8b241d1596ec44d.md": "a5bc72a4e5c68941868a0a32e753d38f4adca42809c1c9bac8c65a941e3beef5",
+    "wiki/meta/xhs-sources/src-69f3cca1534b4833a8b241d1596ec44d.json": "e592bdf6c9e3192d3aa2bda61b21cbc9508e36ee879350da5cdd039140e72407",
+    "wiki/xhs/inner/drawer-depth-measurement.md": "b1fc1dcadf5f3c48da91d8b470eb8dfc1fc7341c2676c36f84f9bd7636eb5a0d",
+    "wiki/xhs/xhs-playbook.md": "3d86d78330b3b8d4ea71f6b168d6bad2d8329d550c84e0cecf3e29a96489fd76"
+  },
+  "modes": {
+    ".raw/xhs/src-69f3cca1534b4833a8b241d1596ec44d.md": 384,
+    "wiki/meta/xhs-sources/src-69f3cca1534b4833a8b241d1596ec44d.json": 384,
+    "wiki/xhs/inner/drawer-depth-measurement.md": 384,
+    "wiki/xhs/xhs-playbook.md": 420
+  },
+  "operation_id": "xhs-1a237daeea4a4500a270725d5a21cf22",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

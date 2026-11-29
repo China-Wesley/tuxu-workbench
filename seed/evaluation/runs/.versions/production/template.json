@@ -1,0 +1,54 @@
+[
+  {
+    "id": "config-34fb9e551a8186792e74c6108d02843e5685fe3dd3fbe22dc788ea49726a4492",
+    "number": 1,
+    "parent": null,
+    "created": "2026-11-28T16:17:20+00:00",
+    "note": "本地模板拆解示例",
+    "config": {
+      "stage": "template",
+      "provider": "codex",
+      "model": "default",
+      "instructions": "从参考封面和内页提取可以复用的模板。\n逐页记录元素的位置、层级与可替换范围，标出必须保留的图层。\n把文案拆成读者问题、标题结构和内页承诺。用占位符替换客户专属事实。\n交付封面替换规则、笔记替换规则和检查清单，每条规则标明参考页。"
+    }
+  },
+  {
+    "id": "config-a7f653497628a17de87ec62e19c8261e6820023b8cdeed91b2bc1e3886327dba",
+    "number": 2,
+    "parent": "config-34fb9e551a8186792e74c6108d02843e5685fe3dd3fbe22dc788ea49726a4492",
+    "created": "2026-11-28T16:30:01+00:00",
+    "note": "工作台封面与笔记替换规则",
+    "config": {
+      "stage": "template",
+      "provider": "bailian",
+      "model": "qwen-plus",
+      "instructions": "从原始图文、图层和勾选状态起草两份可操作的替换规则，分别引用 @Lxx、@标题、@正文、@标签。返回 {\"cover\":\"…\",\"note\":\"…\"}"
+    }
+  },
+  {
+    "id": "config-56a52b5e47eafd73666761976933be07caa4c3742f2bc49de61e2e9c40934168",
+    "number": 3,
+    "parent": "config-a7f653497628a17de87ec62e19c8261e6820023b8cdeed91b2bc1e3886327dba",
+    "created": "2026-11-29T04:42:24+00:00",
+    "note": "模板生产 Skill · 百炼",
+    "config": {
+      "stage": "template",
+      "provider": "bailian",
+      "model": "qwen-plus",
+      "skill_id": "skill-ef37cec02c0ce0b9046c845df07a862dd6ded8af08dfac22d4f174c3c47c2bb3"
+    }
+  },
+  {
+    "id": "config-1d1077790d41d6b518e5e66328a18dbc311258d55c60641e677a074950f9731d",
+    "number": 4,
+    "parent": "config-56a52b5e47eafd73666761976933be07caa4c3742f2bc49de61e2e9c40934168",
+    "created": "2026-11-29T06:20:59+00:00",
+    "note": "模板生产 Skill · 百炼",
+    "config": {
+      "stage": "template",
+      "provider": "bailian",
+      "model": "qwen-plus",
+      "skill_id": "skill-163c5f1d3b320b688aadd56ee67abc35e855ef6b620c08e9de593cce4a827d80"
+    }
+  }
+]

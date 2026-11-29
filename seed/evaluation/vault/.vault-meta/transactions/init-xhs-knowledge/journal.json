@@ -1,0 +1,156 @@
+{
+  "applied": [
+    ".claude-obsidian.json",
+    ".gitignore",
+    ".obsidian/app.json",
+    ".obsidian/appearance.json",
+    ".obsidian/graph.json",
+    ".obsidian/snippets/vault-colors.css",
+    ".raw/.manifest.json",
+    "inbox/.gitkeep",
+    "wiki/hot.md",
+    "wiki/index.md",
+    "wiki/log.md",
+    "wiki/meta/ledgers/claim-ledger.json",
+    "wiki/meta/ledgers/source-ledger.json",
+    "wiki/overview.md"
+  ],
+  "approval_sha256": "e2457fc9f229c419f7d9894e3aa3140fad2e94640cfd02cc5883ed756576e68b",
+  "completed_epoch": 1795872340.783586,
+  "created_epoch": 1795872340.764192,
+  "expanded_bundle_sha256": "857cf36266a18cf2d3e996402d525ce508fb378590c786e6a53be78203c5f29a",
+  "in_flight": null,
+  "input_bundle_sha256": "857cf36266a18cf2d3e996402d525ce508fb378590c786e6a53be78203c5f29a",
+  "operation_id": "init-xhs-knowledge",
+  "operation_type": "setup",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "5701c6910dcdb39cd0494769e6e8e2814cbb01cf2bc5c29d2b40fcf5094e1453",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".claude-obsidian.json"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "0d62dd96ce7a511d2f0154b6373b7a0bfc74b7985c2342af9357751b9fba42dd",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".gitignore"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "98d4091972008418f3be54fd91d5f3ff43bb6c056543d6fa303f5a2e4413e10a",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".obsidian/app.json"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "d0bd766999b3bb8d45bdb5997916d82c51123c295599ff6a5db39ba40618bd7a",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".obsidian/appearance.json"
+    },
+    {
+      "backup": "0004.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "574d00b8e5c2e16724678023c50a85e727af9067839f8612c55958e525f90c99",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".obsidian/graph.json"
+    },
+    {
+      "backup": "0005.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "908fd97fabd94e989cc979605bb7b17b4da33c409e4846fd701780aea53107fd",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".obsidian/snippets/vault-colors.css"
+    },
+    {
+      "backup": "0006.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "3061feca9f7973930654de66ebf3bb0959e23783f0129ce899634c91e2c050fb",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".raw/.manifest.json"
+    },
+    {
+      "backup": "0007.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "inbox/.gitkeep"
+    },
+    {
+      "backup": "0008.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "8d2eab689edd42d0062ab7aa5b245abbf434a6bafcbeac74d73522a9743e7235",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/hot.md"
+    },
+    {
+      "backup": "0009.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "a7b189ede5e8b0704aa806eba591eae89137c589d85c15cd003689f7cb4a32e5",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/index.md"
+    },
+    {
+      "backup": "0010.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "485ae96dfff1e8b86b9dbae4864f682f2fd806a003d56abc245dfb1483f1710d",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/log.md"
+    },
+    {
+      "backup": "0011.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "13a54525691a19c810658321e646a3cc406e090969984e1f5bcbe384ebe23ef2",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/ledgers/claim-ledger.json"
+    },
+    {
+      "backup": "0012.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "44522d5b887d6289a00c201918ae6e2a1677719189d558d1afccf700216e0f45",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/ledgers/source-ledger.json"
+    },
+    {
+      "backup": "0013.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "d30da09d01a7aefeb8bbf816a3b09505fcc7e711a4b98a57f7321e88f1e31471",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/overview.md"
+    }
+  ]
+}

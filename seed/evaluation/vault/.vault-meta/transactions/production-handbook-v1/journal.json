@@ -1,0 +1,256 @@
+{
+  "applied": [
+    "wiki/meta/xhs-sources/DB-JTBD.json",
+    "wiki/meta/xhs-sources/DB-VALUE.json",
+    "wiki/meta/xhs-sources/DB-PACKAGE.json",
+    "wiki/meta/xhs-sources/DB-WRITING.json",
+    "wiki/meta/xhs-sources/EDIT-PROOF.json",
+    ".raw/xhs/EDIT-PROOF.md",
+    "wiki/meta/xhs-sources/EDIT-REVIEW.json",
+    ".raw/xhs/EDIT-REVIEW.md",
+    "wiki/meta/xhs-sources/TRIAL-BRIEF-01.json",
+    ".raw/xhs/TRIAL-BRIEF-01.md",
+    "wiki/xhs/topic/reader-at-a-decision.md",
+    "wiki/xhs/topic/comment-to-brief.md",
+    "wiki/xhs/topic/topic-material-budget.md",
+    "wiki/xhs/cover/cover-and-title.md",
+    "wiki/xhs/cover/template-fit.md",
+    "wiki/xhs/inner/label-the-action.md",
+    "wiki/xhs/inner/matched-comparison.md",
+    "wiki/xhs/copy/lead-with-answer.md",
+    "wiki/xhs/copy/show-the-step.md",
+    "wiki/xhs/copy/distinct-headlines.md",
+    "wiki/xhs/review/audit-promises.md",
+    "wiki/xhs/review/feedback-to-one-change.md",
+    "wiki/xhs/review/read-delivery-data.md",
+    "wiki/xhs/xhs-playbook.md"
+  ],
+  "approval_sha256": "6c50865d3278e7de73784daf85a5f4333fd7fca7a98c5d34dceb515a175e45a5",
+  "completed_epoch": 1795881063.599432,
+  "created_epoch": 1795881063.562318,
+  "expanded_bundle_sha256": "b8be75f39ede0395dfa3cce9f4da4fa7a99de09183e650f965e64e92691daa69",
+  "in_flight": null,
+  "input_bundle_sha256": "b8be75f39ede0395dfa3cce9f4da4fa7a99de09183e650f965e64e92691daa69",
+  "operation_id": "production-handbook-v1",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "78f92ee7d6d0378cc5e1b20ae99ddc46a79e254b38631263dc322caf8e83dd6b",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/xhs-sources/DB-JTBD.json"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "ea41600332a5df7c2e4fe2c44cc776d9980ab998c6a6a2875bd7f795ab3eaf4c",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/xhs-sources/DB-VALUE.json"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "c15ffcb35cb2b37841da2f0f5e3f21e8a25f97b27c2b2a40ddf3eb7b67689080",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/xhs-sources/DB-PACKAGE.json"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "a8886a7e65147da6f5a376a7abfed77779d862377034df58ed72718236bfa107",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/xhs-sources/DB-WRITING.json"
+    },
+    {
+      "backup": "0004.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "98e195c83d5291370d5f51abf86322ecc22fb1e3448a96543d39b38817ae4327",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/xhs-sources/EDIT-PROOF.json"
+    },
+    {
+      "backup": "0005.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "5d2774734e2ec7d1dc1e8bb633fcd3efa6677b123cae21b2cce48b57d17f04b9",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".raw/xhs/EDIT-PROOF.md"
+    },
+    {
+      "backup": "0006.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "f087c1ef51fdc3b5475442437489b25687040846c435e364c4014663d958df79",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/xhs-sources/EDIT-REVIEW.json"
+    },
+    {
+      "backup": "0007.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "746e1cbb07f474acf4c7b16af1a446bf69869973a2e18343f247c04357acb06e",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".raw/xhs/EDIT-REVIEW.md"
+    },
+    {
+      "backup": "0008.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "006166f49454ccf51763b8d39dfc4921cfc5213333405c06d6c48e7d42f241ba",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/xhs-sources/TRIAL-BRIEF-01.json"
+    },
+    {
+      "backup": "0009.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "95df5aecf89c9895aa783512eab8d541eaac1418fae2e0ce0aee083064cbbd12",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".raw/xhs/TRIAL-BRIEF-01.md"
+    },
+    {
+      "backup": "0010.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "e6a56ceb8a3c8ddb63519e6d4bf3949e697f9fa7cc44b81434d01552c1f255ad",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/topic/reader-at-a-decision.md"
+    },
+    {
+      "backup": "0011.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "48ba105f6c5837bd842660d2d9fff80adc1459735367ae96b7cafc3844fe9ead",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/topic/comment-to-brief.md"
+    },
+    {
+      "backup": "0012.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "19942edc663bfc277e06883a97ec30fafaba14e029fce6d5e2f547957e389e90",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/topic/topic-material-budget.md"
+    },
+    {
+      "backup": "0013.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "0fe54f4addcd04ea8d2eed7a558740e28930161cc2cd0ff719c4399084952511",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/cover/cover-and-title.md"
+    },
+    {
+      "backup": "0014.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "ad44bcc842a310fa69a68c001cff028cdb2a3073699a59b6185a7e6a9541faed",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/cover/template-fit.md"
+    },
+    {
+      "backup": "0015.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "65d64bed78c902cb8632464003b0892d35b8be0cb128bf082e8bdae135163b00",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/inner/label-the-action.md"
+    },
+    {
+      "backup": "0016.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "40f8d7afad9a249a6e4bf6e04dbc7c6629cbac80175ec6067cb6ec463d0302ca",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/inner/matched-comparison.md"
+    },
+    {
+      "backup": "0017.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "3c357c63f7c2e549d0ac672f0b27a8328b890fd621bf42c00dfb65ce5e494820",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/copy/lead-with-answer.md"
+    },
+    {
+      "backup": "0018.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "eb92c2d69e063d31c404807626b7b7e946f26c8f0aaddb6b6df754a59ff7591d",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/copy/show-the-step.md"
+    },
+    {
+      "backup": "0019.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "0e67f7f22b8548bebe2bb775b071b8d162108d5703d0620cae3bda10ec04d0b9",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/copy/distinct-headlines.md"
+    },
+    {
+      "backup": "0020.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "c3c6ecf77102ed7fe21bfd9ef281059d42607f94e9ba63829ad78fb6f80d8536",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/review/audit-promises.md"
+    },
+    {
+      "backup": "0021.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "750e8bbc7d836a5dd2739b63f3bc92d41f7299f7ab29b2a8e311ccaa7993a2f4",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/review/feedback-to-one-change.md"
+    },
+    {
+      "backup": "0022.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "77856b3997414dc315b83c1fb08d4860bf2f9e76a797d7c9003bf825bb8e4a18",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/review/read-delivery-data.md"
+    },
+    {
+      "backup": "0023.original",
+      "mode": "replace",
+      "new_mode": 420,
+      "new_sha256": "3f970db2b11c722bd4c0ac087d8789916e1f91677d57f31974ad7bce0c2a7bac",
+      "original_mode": 420,
+      "original_sha256": "3d86d78330b3b8d4ea71f6b168d6bad2d8329d550c84e0cecf3e29a96489fd76",
+      "path": "wiki/xhs/xhs-playbook.md"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "path": "darwin-skill",
+    "repository": "https://github.com/alchaincyf/darwin-skill.git",
+    "commit": "5a8e633a20ea5bb2bf8b9c697c6da04ad85740ba"
+  },
+  {
+    "path": "xhs-knowledge/.vendor/claude-obsidian",
+    "repository": "https://github.com/AgriciDaniel/claude-obsidian.git",
+    "commit": "2e545563172f97f02ecaaaab376ceea1246a0583"
+  }
+]

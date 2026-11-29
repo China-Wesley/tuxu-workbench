@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["coordinateSpace", "layers"],
+  "properties": {
+    "coordinateSpace": {"type": "string", "enum": ["normalized", "normalized_1000", "pixels"]},
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "text", "box"],
+        "properties": {
+          "kind": {"type": "string", "enum": ["text", "image"]},
+          "text": {"type": "string"},
+          "box": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}}
+        }
+      }
+    }
+  }
+}

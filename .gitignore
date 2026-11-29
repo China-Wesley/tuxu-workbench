@@ -1,0 +1,18 @@
+# Each checkout starts from seed/ and saves its own changes in data/.
+/data/
+/.venv/
+/.runtime/
+.tuxu-restore*.lock
+.tuxu-restore-*/
+node_modules/
+__pycache__/
+*.py[cod]
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+.DS_Store
+.env
+.env.*
+!.env.example
+.codex/
+model-keys.json

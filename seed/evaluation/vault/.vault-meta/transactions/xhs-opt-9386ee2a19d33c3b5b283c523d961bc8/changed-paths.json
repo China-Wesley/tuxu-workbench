@@ -1,0 +1,27 @@
+{
+  "approval_sha256": "f8556c92634f5e16a1c0e390f1f502bf31de8e15bbea53853b04d2795dffd9c8",
+  "bundle_sha256": "189e6fb24a8afe229870707949e4493e6040723cf6ab9773a05066c5e4f52c3b",
+  "changed_paths": [
+    ".raw/xhs/src-opt-9386ee2a19d33c3b5b283c523d961bc8.md",
+    "wiki/meta/xhs-sources/src-opt-9386ee2a19d33c3b5b283c523d961bc8.json",
+    "wiki/xhs/review/audit-promises.md",
+    "wiki/xhs/review/feedback-to-one-change.md"
+  ],
+  "expanded_bundle_sha256": "189e6fb24a8afe229870707949e4493e6040723cf6ab9773a05066c5e4f52c3b",
+  "hashes": {
+    ".raw/xhs/src-opt-9386ee2a19d33c3b5b283c523d961bc8.md": "c30278d984902a228708155d1373d7a4496043a0f8e8b78aa3be2002966f06fe",
+    "wiki/meta/xhs-sources/src-opt-9386ee2a19d33c3b5b283c523d961bc8.json": "43c79a0583d2d2a8ff66a69f67c03b4500b6ab598ee04c3f715c1989edfed508",
+    "wiki/xhs/review/audit-promises.md": "8f4c247b54297636758f47fee81a334752fede670d8ebc94935fce12edf5a753",
+    "wiki/xhs/review/feedback-to-one-change.md": "2512759a3f1a253ad2b05a3c32ad1c24d912369e078170f0d470d79947d59a57"
+  },
+  "modes": {
+    ".raw/xhs/src-opt-9386ee2a19d33c3b5b283c523d961bc8.md": 384,
+    "wiki/meta/xhs-sources/src-opt-9386ee2a19d33c3b5b283c523d961bc8.json": 384,
+    "wiki/xhs/review/audit-promises.md": 384,
+    "wiki/xhs/review/feedback-to-one-change.md": 384
+  },
+  "operation_id": "xhs-opt-9386ee2a19d33c3b5b283c523d961bc8",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-result.v1",
+  "status": "complete"
+}

@@ -1,0 +1,26 @@
+{
+  "applied": [
+    "wiki/xhs/copy/show-the-step.md"
+  ],
+  "approval_sha256": "5b3ab1d8e04c7519b80739ef799dcd9f6023d4a4897afb7fbac19a77879307c1",
+  "completed_epoch": 1795881311.945367,
+  "created_epoch": 1795881311.9415948,
+  "expanded_bundle_sha256": "fd15fa8984446695c967cf57cc35269367605851e1627fab071eb3a161e6abdd",
+  "in_flight": null,
+  "input_bundle_sha256": "fd15fa8984446695c967cf57cc35269367605851e1627fab071eb3a161e6abdd",
+  "operation_id": "production-handbook-copy-example-v1",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "replace",
+      "new_mode": 384,
+      "new_sha256": "2aa8a04b4097c85b53af59b4085e8328874dc55146700bf1cd3c9523b556270a",
+      "original_mode": 384,
+      "original_sha256": "eb92c2d69e063d31c404807626b7b7e946f26c8f0aaddb6b6df754a59ff7591d",
+      "path": "wiki/xhs/copy/show-the-step.md"
+    }
+  ]
+}

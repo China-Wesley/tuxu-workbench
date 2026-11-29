@@ -1,0 +1,3522 @@
+[
+  {
+    "id": "pr-20e81646-a10d-4841-82d8-5897bd1f8e54",
+    "case_id": "pc-20eb0f0f1b428881eb80b2f40deb9aef",
+    "type": "content",
+    "mode": "paired",
+    "title": "掌门一对一 · 高中数学条件变式",
+    "created": "2026-11-29T07:04:35.459+00:00",
+    "choice": "A",
+    "verdict": "选 A",
+    "reviewNote": "123123123",
+    "reviewedAt": "2026-11-29T07:13:25.791+00:00",
+    "fieldChoices": {
+      "image": "A",
+      "title": "B",
+      "body": "A",
+      "tags": "B"
+    },
+    "stage": "reviewed",
+    "progress": "已提交盲评",
+    "arms": [
+      {
+        "label": "A",
+        "stage": "needs_info",
+        "progress": "产物待复核",
+        "events": [
+          {
+            "time": "2026-11-29T07:04:35.459+00:00",
+            "stage": "queued",
+            "label": "等待执行"
+          },
+          {
+            "time": "2026-11-29T07:04:35.474+00:00",
+            "stage": "starting",
+            "label": "启动独立创作会话"
+          },
+          {
+            "time": "2026-11-29T07:04:39.421+00:00",
+            "stage": "queued",
+            "label": "已排队"
+          },
+          {
+            "time": "2026-11-29T07:04:39.442+00:00",
+            "stage": "planning",
+            "label": "选择素材模板"
+          },
+          {
+            "time": "2026-11-29T07:04:39.450+00:00",
+            "stage": "planning",
+            "label": "正在选类目"
+          },
+          {
+            "time": "2026-11-29T07:04:39.464+00:00",
+            "stage": "planning",
+            "label": "正在拟定本卡方向"
+          },
+          {
+            "time": "2026-11-29T07:04:39.472+00:00",
+            "stage": "planning",
+            "label": "制卡指令 · 开始"
+          },
+          {
+            "time": "2026-11-29T07:05:04.288+00:00",
+            "stage": "planning",
+            "label": "制卡指令 · 已返回"
+          },
+          {
+            "time": "2026-11-29T07:05:04.293+00:00",
+            "stage": "planning",
+            "label": "正在选模板"
+          },
+          {
+            "time": "2026-11-29T07:05:07.068+00:00",
+            "stage": "planning",
+            "label": "已选定模板"
+          },
+          {
+            "time": "2026-11-29T07:05:07.082+00:00",
+            "stage": "drafting",
+            "label": "撰写笔记和图层文案"
+          },
+          {
+            "time": "2026-11-29T07:05:07.091+00:00",
+            "stage": "drafting",
+            "label": "正在写标题、正文和图层文案"
+          },
+          {
+            "time": "2026-11-29T07:06:09.980+00:00",
+            "stage": "drafting",
+            "label": "定向修订第 1 轮 · 正文（命中禁用词 课前/课中/课后/最；档案未确认 每天2小时/即日起/2026年）、L03（档案未确认 每天2小时）、L05（命中禁用词 第一）"
+          },
+          {
+            "time": "2026-11-29T07:06:15.548+00:00",
+            "stage": "drafting",
+            "label": "修订第 1 轮校验 · 已通过 L03 / 待处理 正文、L05"
+          },
+          {
+            "time": "2026-11-29T07:06:15.565+00:00",
+            "stage": "drafting",
+            "label": "定向修订第 2 轮 · 正文（命中禁用词 课中/课后；档案未确认 2026年）、L05（命中禁用词 第一）"
+          },
+          {
+            "time": "2026-11-29T07:06:19.302+00:00",
+            "stage": "drafting",
+            "label": "修订第 2 轮校验 · 已通过 0 项 / 待处理 正文、L05"
+          },
+          {
+            "time": "2026-11-29T07:06:19.321+00:00",
+            "stage": "drafting",
+            "label": "定向修订第 3 轮 · 正文（命中禁用词 课中/课后；档案未确认 2026年）、L05（命中禁用词 第一）"
+          },
+          {
+            "time": "2026-11-29T07:06:21.884+00:00",
+            "stage": "drafting",
+            "label": "修订第 3 轮校验 · 已通过 0 项 / 待处理 正文、L05"
+          },
+          {
+            "time": "2026-11-29T07:06:21.906+00:00",
+            "stage": "drafting",
+            "label": "定向修订第 4 轮 · 正文（命中禁用词 课中/课后；档案未确认 2026年）、L05（命中禁用词 第一）"
+          },
+          {
+            "time": "2026-11-29T07:06:24.430+00:00",
+            "stage": "drafting",
+            "label": "修订第 4 轮校验 · 已通过 0 项 / 待处理 正文、L05"
+          },
+          {
+            "time": "2026-11-29T07:06:24.440+00:00",
+            "stage": "drafting",
+            "label": "正在逐字段核对客户事实"
+          },
+          {
+            "time": "2026-11-29T07:06:25.425+00:00",
+            "stage": "drafting",
+            "label": "终稿需复核 · 正文、L05"
+          },
+          {
+            "time": "2026-11-29T07:06:25.444+00:00",
+            "stage": "imaging",
+            "label": "制作封面"
+          },
+          {
+            "time": "2026-11-29T07:06:25.453+00:00",
+            "stage": "imaging",
+            "label": "正在生成"
+          },
+          {
+            "time": "2026-11-29T07:06:25.469+00:00",
+            "stage": "imaging",
+            "label": "生成封面 · 开始"
+          },
+          {
+            "time": "2026-11-29T07:08:34.990+00:00",
+            "stage": "imaging",
+            "label": "生成封面 · 已返回"
+          },
+          {
+            "time": "2026-11-29T07:08:34.994+00:00",
+            "stage": "finishing",
+            "label": "正在核验"
+          },
+          {
+            "time": "2026-11-29T07:08:59.577+00:00",
+            "stage": "finishing",
+            "label": "成品已生成，以下位置仍需复核：成图 OCR 第 4 行、正文、L05"
+          },
+          {
+            "time": "2026-11-29T07:08:59.601+00:00",
+            "stage": "finishing",
+            "label": "校验并保存图文"
+          },
+          {
+            "time": "2026-11-29T07:08:59.611+00:00",
+            "stage": "finishing",
+            "label": "校样回写 · 开始"
+          },
+          {
+            "time": "2026-11-29T07:09:11.545+00:00",
+            "stage": "finishing",
+            "label": "校样回写 · 已返回"
+          },
+          {
+            "time": "2026-11-29T07:09:11.548+00:00",
+            "stage": "needs_info",
+            "label": "产物待复核"
+          }
+        ],
+        "error": null,
+        "note": {
+          "title": "跟着掌门一对一学15天❗高中数学（省心版）",
+          "body": "「你算出顶点在 x＝2，那题目允许 x 取 2 吗？」\n\n很多孩子会算 y＝(x−2)²＋1 的顶点坐标（2,1），但一遇到条件变化就卡住：\n✅ 当 0≤x≤3 时，顶点在区间内 → 函数值能取到下界 1；\n❌ 当 0≤x≤1 时，顶点落在区间外 → 图像在该段单调递减，可取到的下界实际取在右端点 x＝1，函数值为 2。\n\n问题不在不会算，而在漏查「定义域是否包含临界点」——这正是高中数学从计算走向逻辑的关键一步。\n\n掌门一对一线上一对一真人直播课，专为高中生设计：\n🔹 居家上课，固定一个老师专属授课，全程围绕孩子真实错因展开；\n🔹 每次上课之前基于近期学情诊断，生成定制学习安排；\n🔹 课中针对性讲解，比如用同一道抛物线题，请孩子先圈出 x 允许范围，再对照图像说清“为什么这次要看端点”；\n🔹 课后即时同步学情反馈，让家长清楚知道孩子今天理清了哪个逻辑断点。\n\n不是泛讲知识点，而是带孩子走通「识别条件→定位图像→判断取值」的完整思维链。15天，稳扎稳打补上高中数学的底层逻辑。\n\n报名要求：32岁以上家长\n截止日期：2026年12月31日",
+          "tags": [
+            "高中数学",
+            "掌门一对一",
+            "线上一对一",
+            "真人直播",
+            "居家上课",
+            "定制学习安排",
+            "学情反馈",
+            "针对性讲解",
+            "固定一个老师"
+          ]
+        },
+        "draftPreview": false,
+        "image": "/api/media/2fadc56947a8c178ea6f9074f6f131c7a55f75a0373525de77076e737cd3dfdd.png",
+        "images": [
+          "/api/media/2fadc56947a8c178ea6f9074f6f131c7a55f75a0373525de77076e737cd3dfdd.png"
+        ],
+        "templateName": "跟着1对1学15天❗拿下高中数学（省心版）",
+        "templateImage": "/api/media/9232278522b1abfd063ace9ddeb4df8b603a11df892bed73169e435da539be0c.png",
+        "category": [
+          "K12教育",
+          "数学",
+          "高中"
+        ],
+        "sensitive": {
+          "words": [
+            "具体分数",
+            "fen",
+            "提分",
+            "📈芬",
+            "中kao",
+            "高芬",
+            "冲前排",
+            "新k标",
+            "小升初",
+            "🏫内",
+            "冲前3",
+            "数理差生",
+            "尖子生",
+            "初阶数学",
+            "初阶物理",
+            "逆袭",
+            "班级前排",
+            "带你到三位数",
+            "初升高",
+            "幼小衔接",
+            "名列前茅",
+            "课前",
+            "课中",
+            "课后",
+            "教的📖",
+            "高f",
+            "冲进年级前三",
+            "难度拔高",
+            "学霸",
+            "弯道超车",
+            "稳步提升",
+            "讲语文",
+            "错题",
+            "短板",
+            "补强",
+            "补基础",
+            "大考",
+            "命题",
+            "考查重点",
+            "重难点",
+            "学习📈",
+            "做ti",
+            "读ti技巧",
+            "一站式伴学",
+            "丢分",
+            "基础薄弱",
+            "取得进步",
+            "刷题",
+            "抢跑",
+            "赢在起跑线",
+            "独家",
+            "出分案例",
+            "稳稳不掉队",
+            "带出过99个清北学生",
+            "最快一周",
+            "普娃逆袭",
+            "金牌",
+            "最",
+            "清华北大",
+            "保分",
+            "稳过",
+            "短期大幅提分",
+            "一次通关",
+            "速成",
+            "必进步",
+            "高效提分",
+            "大幅涨分",
+            "分数提升",
+            "排名前进",
+            "考前冲刺提分",
+            "XX分提升",
+            "3个月涨XX分",
+            "班级排名提升",
+            "升学率",
+            "提分率",
+            "通过率",
+            "别人都在补",
+            "不补习会落后",
+            "差距拉大",
+            "成绩差影响升学",
+            "孩子跟不上",
+            "成绩垫底",
+            "差等生",
+            "拖后腿",
+            "校内教学不足",
+            "家长辅导无用",
+            "学校资源稀缺",
+            "真实成绩单",
+            "录取名单",
+            "学员前后成绩对比",
+            "试卷分数",
+            "试卷批改痕迹",
+            "第一",
+            "顶尖",
+            "全网首选",
+            "百分百",
+            "根治",
+            "彻底解决",
+            "万能",
+            "独家秘方",
+            "永久有效",
+            "线下补课",
+            "集训营",
+            "寄宿辅导",
+            "免费领资料",
+            "高分宝典"
+          ],
+          "hits": [
+            {
+              "field": "成图 OCR 第 4 行",
+              "word": "第一",
+              "layers": [
+                "L05"
+              ]
+            },
+            {
+              "field": "正文",
+              "word": "课中"
+            },
+            {
+              "field": "正文",
+              "word": "课后"
+            },
+            {
+              "field": "L05",
+              "word": "第一"
+            }
+          ],
+          "status": "命中",
+          "coverOCR": "已核验"
+        },
+        "missing": [],
+        "mismatches": [
+          {
+            "id": "L01",
+            "expected": "假期规划",
+            "actual": "",
+            "match": false
+          },
+          {
+            "id": "L02",
+            "expected": "高中数学",
+            "actual": "",
+            "match": false
+          },
+          {
+            "id": "L03",
+            "expected": "✅（省心版）",
+            "actual": "日（省心版）",
+            "match": false
+          }
+        ],
+        "reviewIssues": [
+          {
+            "field": "body",
+            "reason": "命中禁用词 课中/课后；档案未确认 2026年"
+          },
+          {
+            "field": "L05",
+            "reason": "命中禁用词 第一"
+          }
+        ],
+        "copyRevision": {
+          "round": 4,
+          "status": "checked",
+          "fields": [
+            "body",
+            "L05"
+          ],
+          "passed": [],
+          "pending": [
+            "body",
+            "L05"
+          ]
+        },
+        "layoutIssues": [],
+        "sensitiveRepair": {
+          "layers": [],
+          "status": "命中"
+        },
+        "templateImages": [
+          "/api/media/9232278522b1abfd063ace9ddeb4df8b603a11df892bed73169e435da539be0c.png"
+        ],
+        "checks": {
+          "封面与文稿齐全": true,
+          "图层文字校验通过": false,
+          "无需补充资料": true,
+          "禁用词核验完成": false,
+          "文稿字段核验": false,
+          "图层排版核验": true
+        },
+        "role": "control",
+        "skills": [
+          {
+            "name": "tuxu-produce-content",
+            "sha256": "4751e70dae89cffe0314231593792c4818f6149c6926bb7812fda8a4d9e3d786",
+            "version": "skill-7ea918e0ace73c3b788070538b8056c8b06db0b0e1c89d6cd5d12450ebad9271",
+            "label": "skill-7ea918e0ace73c3b788070538b8056c8b06db0b0e1c89d6cd5d12450ebad9271",
+            "parent": "skill-7ea918e0ace73c3b788070538b8056c8b06db0b0e1c89d6cd5d12450ebad9271"
+          },
+          {
+            "name": "tuxu-select-template",
+            "sha256": "b594e4d11e9712fb6785db7ab94ee7be43989263efeb555e2fe59ffe65ed326b",
+            "version": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b",
+            "label": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b",
+            "parent": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b"
+          },
+          {
+            "name": "tuxu-render-note",
+            "sha256": "38b871b0c0089798b924145fac865f5917f45ec647db020050753d12ed0dbfce",
+            "version": "skill-57d930036fb26c218b950c186340d7366d2b464942b190ce27099f14d37a1289",
+            "label": "skill-57d930036fb26c218b950c186340d7366d2b464942b190ce27099f14d37a1289",
+            "parent": "skill-57d930036fb26c218b950c186340d7366d2b464942b190ce27099f14d37a1289"
+          }
+        ],
+        "modelConfig": {
+          "id": "config-dc71e4191cfe5e4670968e6ebc629acbe790bb26541cdee0e9e6226729ef5c99",
+          "number": 4,
+          "provider": "bailian",
+          "model": "qwen-plus"
+        },
+        "sessionId": "01a2261e-b38f-71d2-a710-3bf97662edaa",
+        "drawId": "000d5c30-8604-4576-a778-dbb0900072b7",
+        "categorySelection": {
+          "provider": "唯一候选，直接选用",
+          "choice": "C001",
+          "options": {
+            "C001": "K12教育 / 数学 / 高中"
+          },
+          "path": [
+            "K12教育",
+            "数学",
+            "高中"
+          ],
+          "skill": {
+            "name": "tuxu-select-template",
+            "sha256": "b594e4d11e9712fb6785db7ab94ee7be43989263efeb555e2fe59ffe65ed326b",
+            "version": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b"
+          }
+        },
+        "selection": {
+          "provider": "七牛 Jev",
+          "requestId": "chatdecisions-eb1f9d33117742e5aab436de933e70f1",
+          "model": "typesafe/jev-1.14",
+          "choice": "T002",
+          "probabilities": {
+            "T001": 0.27,
+            "T002": 0.36,
+            "T003": 0.19,
+            "T004": 0.18
+          },
+          "confidence": 0.15,
+          "options": {
+            "T001": "高中数学 · 手写招生页与师资介绍",
+            "T002": "跟着1对1学15天❗拿下高中数学（省心版）",
+            "T003": "名师带学🚀每周2小时轻松搞定高中数学❗",
+            "T004": "网格纸 · 三行主张与活动日期"
+          },
+          "input": {
+            "model": "jev-1.14",
+            "state": {
+              "参考知识": [
+                {
+                  "id": "cover-and-title",
+                  "revision": "0fe54f4addcd04ea8d2eed7a558740e28930161cc2cd0ff719c4399084952511",
+                  "title": "让封面和发布标题分工",
+                  "stage": "cover",
+                  "body": "封面负责让读者在滑动时认出对象和问题；发布标题再补一个会影响点击判断的条件。两处合读应比任何一处单独读多得到一条信息。\n\n## 排一版\n把封面图缩到手机信息流大小，先遮住标题读主句，再露出标题看它补了什么。若两行逐字相同，把对象、场景或具体动作挪到更清楚的一处。\n## 试写一篇\n封面画拉开的抽屉和一把尺，主句写「前板算不算？」。发布标题试写「买收纳盒前，抽屉深度从哪儿量」。两句分别交代眼前的疑问和何时用得上答案。\n## 自查\n封面的对象让人认得出吗？标题新增的条件在内页哪处得到解释？\n\n可先做 [[cover-object]] 的缩略图检查。"
+                },
+                {
+                  "id": "reader-at-a-decision",
+                  "revision": "e6a56ceb8a3c8ddb63519e6d4bf3949e697f9fa7cc44b81434d01552c1f255ad",
+                  "title": "从读者要做的决定选题",
+                  "stage": "topic",
+                  "body": "读者准备做哪件事，做到哪一步需要这篇笔记？把答案写成一句能在现场问出口的话，再决定拍什么。\n\n## 从材料里找这个时刻\n在评论或客户记录里圈出一个动词，再找出阻碍这个动作的细节。如果只圈到「喜欢」「好看」，去原图找一处读者可能要判断的位置，把推测记成待验证的选题。\n## 试写一篇\n准备给书桌买收纳盒的人，站在抽屉前会问「把手和前板算不算深度？」封面拍拉开的抽屉，内页把尺子放到盒子实际能占用的位置。这一个问题就够安排两张图。\n## 自查\n把标题念给同事，让对方说出读完能做什么。如果只得到「了解收纳」，继续缩小到一个具体动作。\n\n接着用 [[topic-material-budget|现有素材]] 检查这篇能讲多远。"
+                }
+              ],
+              "customer": {
+                "name": "掌门一对一线上真人全科1对1在线直播辅导",
+                "product": "掌门一对一线上真人全科1对1在线直播辅导",
+                "category": "K12教育",
+                "sub": "多学科 / 高中",
+                "facts": {
+                  "产品描述": "面向高一至高三学生的线上真人全科1对1直播辅导，由固定授课老师结合学习规划师提供定制学习安排、针对性讲解和学情反馈。",
+                  "目标受众": "付费决策者为32岁以上家长，关注孩子高中阶段学科薄弱、偏科、学习规划不足、线下补习不便、缺少过程反馈等问题；服务对象重点为高一、高二、高三在读高中生，尤其适合需要居家线上学习、希望针对性查漏补缺、希望固定老师长期跟进的家庭。",
+                  "核心卖点": "覆盖高中数学、语文、英语、物理、化学、生物、地理等可投学科，适配高一、高二、高三不同学习阶段需求\n授课老师具备985/211等高校背景及多年教学经验，熟悉高中教材体系与学生常见思维卡点\n线上真人直播1对1，固定一个老师专属授课，围绕个人薄弱点做针对性讲解与纠正\n上课前通过学情诊断定位知识漏洞、方法问题和思维盲区，并生成定制学习安排\n模块化拆解教学，侧重逻辑、模型和解题思维，减少机械练习\n覆盖高一衔接、高二查漏、高三阶段复习规划等不同学习阶段需求\n16年团队1对1教学经验，授课老师+学习规划师双师伴学\n形成规划、授课、复盘、答疑、家长反馈的学习闭环，减少问题堆积\n配套专属学科学习资料，结合定制作业、完成跟进、批改答疑，让学习过程可视化\n通过VIP沟通群向家长同步学情反馈，便于家长了解孩子学习过程\n线上居家上课，时间更灵活，不用通勤接送，缺课内容可回看复习\n配套手写板、直播界面和教辅资料，增强线上互动与书写演示体验"
+                }
+              },
+              "candidates": {
+                "T001": {
+                  "name": "高中数学 · 手写招生页与师资介绍",
+                  "title": "高中数学差生救星🔥猿辅导网课负责到出分！",
+                  "rules": {
+                    "cover": "保留手写便签的留白、行距和批注形式。将招收对象改成客户档案明确的学习问题。课时、费用、效果及报名条件需要客户资料支持，资料缺失时改用可核实的课程安排。",
+                    "note": "@标题 点明高中数学的具体学习问题。@正文 从学生困惑切入，说明客户档案证实的教学方式与师资，和第二页的信息对应。价格、成绩、优惠、限定资格均须有客户资料依据。@标签 采用真实学段、科目与服务类型。"
+                  },
+                  "layers": [
+                    {
+                      "id": "BG",
+                      "kind": "background",
+                      "text": "背景",
+                      "replaceable": false,
+                      "customerField": null
+                    },
+                    {
+                      "id": "L01",
+                      "kind": "text",
+                      "text": "*仅面向全国普通高校统一招生",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L02",
+                      "kind": "text",
+                      "text": "*仅面向32岁以上家长",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L03",
+                      "kind": "text",
+                      "text": "Date: 11.13",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L04",
+                      "kind": "text",
+                      "text": "收数学差生",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L05",
+                      "kind": "text",
+                      "text": "收基础差",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L06",
+                      "kind": "text",
+                      "text": "收底子薄",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L07",
+                      "kind": "text",
+                      "text": "42元/课时",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L08",
+                      "kind": "text",
+                      "text": "逆袭尖子生！",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L09",
+                      "kind": "image",
+                      "text": "蓝色手绘波浪下划线",
+                      "replaceable": false,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L10",
+                      "kind": "image",
+                      "text": "双手交叠的圆脸简笔画",
+                      "replaceable": false,
+                      "customerField": ""
+                    }
+                  ],
+                  "pages": [
+                    {
+                      "page": 1,
+                      "imageRule": "保留手写便签的留白、行距和批注形式。将招收对象改成客户档案明确的学习问题。课时、费用、效果及报名条件需要客户资料支持，资料缺失时改用可核实的课程安排。",
+                      "layers": [
+                        {
+                          "id": "L01",
+                          "kind": "text",
+                          "text": "*仅面向全国普通高校统一招生",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L02",
+                          "kind": "text",
+                          "text": "*仅面向32岁以上家长",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L03",
+                          "kind": "text",
+                          "text": "Date: 11.13",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L04",
+                          "kind": "text",
+                          "text": "收数学差生",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L05",
+                          "kind": "text",
+                          "text": "收基础差",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L06",
+                          "kind": "text",
+                          "text": "收底子薄",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L07",
+                          "kind": "text",
+                          "text": "42元/课时",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L08",
+                          "kind": "text",
+                          "text": "逆袭尖子生！",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L09",
+                          "kind": "image",
+                          "text": "蓝色手绘波浪下划线",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L10",
+                          "kind": "image",
+                          "text": "双手交叠的圆脸简笔画",
+                          "replaceable": false
+                        }
+                      ]
+                    },
+                    {
+                      "page": 2,
+                      "imageRule": "沿用分行师资介绍的版式，用客户已确认的教学服务、教师资料与获授权的配图替换原品牌、肖像、姓名、院校及履历。无对应教师资料时可改为教学环节说明，配图缺失则标记待补。底部行动提示只使用真实可用的服务。",
+                      "layers": [
+                        {
+                          "id": "L01",
+                          "kind": "text",
+                          "text": "*仅面向全国普通高校统一招生",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L02",
+                          "kind": "text",
+                          "text": "*仅面向32岁以上家长",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L03",
+                          "kind": "text",
+                          "text": "猿辅导高中数学名师带学",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L04",
+                          "kind": "image",
+                          "text": "绿色对勾图标",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L05",
+                          "kind": "text",
+                          "text": "直击考点",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L06",
+                          "kind": "image",
+                          "text": "绿色对勾图标",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L07",
+                          "kind": "text",
+                          "text": "精准提升",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L08",
+                          "kind": "image",
+                          "text": "绿色对勾图标",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L09",
+                          "kind": "text",
+                          "text": "双师伴学",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L10",
+                          "kind": "image",
+                          "text": "毛子豪半身照",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L11",
+                          "kind": "text",
+                          "text": "毛\n子\n豪",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L12",
+                          "kind": "text",
+                          "text": "经验：7年教学经验，方法独到实战派\n实力：清华大学数学系科班毕业\n特色：对数学教学充满热情，经验丰富\n风格：擅长各种难题的漂亮处理",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L13",
+                          "kind": "text",
+                          "text": "经验：9年教学，注重课堂逻辑\n专业：北京大学毕业，熟知解题痛点、易错点\n特色：贯穿解题背景、答题技巧等多年积淀\n风格：活泼幽默，关注学生听课状态",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L14",
+                          "kind": "text",
+                          "text": "哈\n茹\n雪",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L15",
+                          "kind": "image",
+                          "text": "哈茹雪半身照",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L16",
+                          "kind": "image",
+                          "text": "胡惠达半身照",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L17",
+                          "kind": "text",
+                          "text": "胡\n惠\n达",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L18",
+                          "kind": "text",
+                          "text": "经验：9年教学经验，新浪特约分析嘉宾\n专业：北京大学毕业\n实力：重基础，解题想尽不跳步，方法模型技\n巧大招样样拿手\n风格：轻松有趣，体系清晰，阶梯式提升",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L19",
+                          "kind": "image",
+                          "text": "黄色向下箭头",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L20",
+                          "kind": "text",
+                          "text": "点击【立即咨询】领取0元试听",
+                          "replaceable": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "T002": {
+                  "name": "跟着1对1学15天❗拿下高中数学（省心版）",
+                  "title": "跟着1对1学15天❗拿下高中数学（省心版）",
+                  "rules": {
+                    "cover": "保持背景、构图和固定元素。按客户档案替换已勾选的图层，沿用原字的字号、颜色和对齐方式。",
+                    "note": "@标题 延续参考标题的句式和切入角度。\n@正文 沿用参考笔记的段落结构，产品、价格和效果只引用客户已确认的资料。\n@标签 按客户的学段、学科和实际服务选择。"
+                  },
+                  "layers": [
+                    {
+                      "id": "BG",
+                      "kind": "background",
+                      "text": "背景",
+                      "replaceable": false,
+                      "customerField": null
+                    },
+                    {
+                      "id": "L01",
+                      "kind": "text",
+                      "text": "假期规划",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L02",
+                      "kind": "text",
+                      "text": "高中数学",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L03",
+                      "kind": "text",
+                      "text": "✅（每天2小时省心版）",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L04",
+                      "kind": "text",
+                      "text": "一对一网课\n真的出分",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L05",
+                      "kind": "text",
+                      "text": "第一天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L06",
+                      "kind": "text",
+                      "text": "第二天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L07",
+                      "kind": "text",
+                      "text": "第三天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L08",
+                      "kind": "text",
+                      "text": "集合",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L09",
+                      "kind": "text",
+                      "text": "函数",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L10",
+                      "kind": "text",
+                      "text": "导数及其\n应用",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L11",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L12",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L13",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L14",
+                      "kind": "text",
+                      "text": "第四天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L15",
+                      "kind": "text",
+                      "text": "第五天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L16",
+                      "kind": "text",
+                      "text": "第六天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L17",
+                      "kind": "text",
+                      "text": "第七天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L18",
+                      "kind": "text",
+                      "text": "第八天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L19",
+                      "kind": "text",
+                      "text": "第九天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L20",
+                      "kind": "text",
+                      "text": "三角\n函数",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L21",
+                      "kind": "text",
+                      "text": "解三\n角形",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L22",
+                      "kind": "text",
+                      "text": "平面\n向量",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L23",
+                      "kind": "text",
+                      "text": "数列",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L24",
+                      "kind": "text",
+                      "text": "不等式",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L25",
+                      "kind": "text",
+                      "text": "立体\n几何",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L26",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L27",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L28",
+                      "kind": "text",
+                      "text": "时长：1.5h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L29",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L30",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L31",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L32",
+                      "kind": "text",
+                      "text": "第十天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L33",
+                      "kind": "text",
+                      "text": "第十一天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L34",
+                      "kind": "text",
+                      "text": "第十二天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L35",
+                      "kind": "text",
+                      "text": "第十三天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L36",
+                      "kind": "text",
+                      "text": "第十四天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L37",
+                      "kind": "text",
+                      "text": "第十五天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L38",
+                      "kind": "text",
+                      "text": "立体\n几何",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L39",
+                      "kind": "text",
+                      "text": "圆锥曲线\n与方程",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L40",
+                      "kind": "text",
+                      "text": "统计",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L41",
+                      "kind": "text",
+                      "text": "概率",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L42",
+                      "kind": "text",
+                      "text": "推理与\n证明",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L43",
+                      "kind": "text",
+                      "text": "复数",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L44",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L45",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L46",
+                      "kind": "text",
+                      "text": "时长：1.5h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L47",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L48",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L49",
+                      "kind": "text",
+                      "text": "时长：1.5h",
+                      "replaceable": true,
+                      "customerField": ""
+                    }
+                  ]
+                },
+                "T003": {
+                  "name": "名师带学🚀每周2小时轻松搞定高中数学❗",
+                  "title": "名师带学🚀每周2小时轻松搞定高中数学❗",
+                  "rules": {
+                    "cover": "保持背景、构图和固定元素。按客户档案替换已勾选的图层，沿用原字的字号、颜色和对齐方式。",
+                    "note": "@标题 延续参考标题的句式和切入角度。\n@正文 沿用参考笔记的段落结构，产品、价格和效果只引用客户已确认的资料。\n@标签 按客户的学段、学科和实际服务选择。"
+                  },
+                  "layers": [
+                    {
+                      "id": "BG",
+                      "kind": "background",
+                      "text": "背景",
+                      "replaceable": false,
+                      "customerField": null
+                    },
+                    {
+                      "id": "L01",
+                      "kind": "text",
+                      "text": "高一数学春季课程大纲",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L02",
+                      "kind": "text",
+                      "text": "2026·高一数学寒春",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L03",
+                      "kind": "text",
+                      "text": "课程大纲",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L04",
+                      "kind": "text",
+                      "text": "2026·高一数学寒春课程大纲",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L05",
+                      "kind": "text",
+                      "text": "高一数学寒春课程大纲",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L06",
+                      "kind": "text",
+                      "text": "北大名师-傅博宇",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L07",
+                      "kind": "text",
+                      "text": "名师伴学，答疑督导",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L08",
+                      "kind": "text",
+                      "text": "摆脱迷茫，帮助学情诊断",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L09",
+                      "kind": "text",
+                      "text": "主讲全程陪伴，及时反馈答疑",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L10",
+                      "kind": "text",
+                      "text": "根据实际情况，合理定制计划",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L11",
+                      "kind": "text",
+                      "text": "[立即咨询] 领取试听名额",
+                      "replaceable": true,
+                      "customerField": ""
+                    }
+                  ]
+                },
+                "T004": {
+                  "name": "网格纸 · 三行主张与活动日期",
+                  "title": "说几个反直觉的事，我就是机构辞职的老师",
+                  "rules": {
+                    "cover": "@L01【跳过机构】、@L02【直接找老师】、@L03【真的便宜！】分别承载三句短主张。按客户已确认的卖点换字，保留首行红字、次行黑字、末行黄底强调，以及原有行距和对齐。\n@L04【活动从今日到2025年12月1日】只填写本次活动的真实截止日期，缺少日期时标记待补。网格纸背景固定。",
+                    "note": "@标题 沿用从业者讲反直觉经验的切入角度。\n@正文 保留原文分段讲观点、解释原因的结构。师资、课时、价格与服务细节须来自当前客户档案。\n@标签 选择与客户实际学科、学段和授课形式相符的标签。"
+                  },
+                  "layers": [
+                    {
+                      "id": "BG",
+                      "kind": "background",
+                      "text": "背景",
+                      "replaceable": false,
+                      "customerField": null
+                    },
+                    {
+                      "id": "L01",
+                      "kind": "text",
+                      "text": "跳过机构",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L02",
+                      "kind": "text",
+                      "text": "直接找老师",
+                      "replaceable": true,
+                      "customerField": "服务方式"
+                    },
+                    {
+                      "id": "L03",
+                      "kind": "text",
+                      "text": "真的便宜！",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L04",
+                      "kind": "text",
+                      "text": "活动从今日到2025年12月1日",
+                      "replaceable": true,
+                      "customerField": "活动截止日期"
+                    }
+                  ]
+                }
+              },
+              "direction": "面向高中生家长，从一句能直接问孩子的话切入：「你算出顶点在 x＝2，那题目允许 x 取 2 吗？」用同一道高中数学示例贯穿全篇。y＝(x−2)²＋1，当 0≤x≤3 时，顶点在区间内，x＝2 时函数值取到下界 1。把条件改成 0≤x≤1，顶点就落在区间外。这个区间上图像从左往右下降，x＝1 时函数值取到下界 2。点明孩子可能已经会算顶点，却漏查了顶点能否取到。内页用同一条抛物线突出两段取值区间，标清顶点和右端点，让家长看出条件变了以后该检查哪一步。用这道自拟题示范针对性讲解，可以先请孩子说出 x 的允许范围，再对照图像解释为什么改看右端点。服务表述仅依据 huajing-spu-251 高中数学档案。正文自然写入「掌门一对一」「线上一对一」「真人直播」「居家上课」「固定一个老师」「专属授课」「针对性讲解」「定制学习安排」「学情反馈」。类目沿用唯一候选 K12教育／数学／高中，按所选模板安排页序，尾页沿用参考笔记的角色和结构。沿用本批冻结的 reader-at-a-decision 和 audit-promises，逐项核对封面、内页、正文及标签中的服务表述，并按档案检查必含词和禁用词，数学表述统一用「取到下界」。",
+              "editorBrief": "给高中生家长做一篇小红书图文。用一道二次函数条件改变的例子讲清孩子为什么卡住，以及线上一对一如何针对性讲解。仅写客户档案可证实的服务，满足必含词和禁用词要求。",
+              "previousChoices": []
+            },
+            "questions": {
+              "template": {
+                "type": "choice",
+                "criteria": {
+                  "T001": "高中数学 · 手写招生页与师资介绍",
+                  "T002": "跟着1对1学15天❗拿下高中数学（省心版）",
+                  "T003": "名师带学🚀每周2小时轻松搞定高中数学❗",
+                  "T004": "网格纸 · 三行主张与活动日期"
+                },
+                "instructions": "# Jev 素材选模\n\n读取 Jev state 中本轮的「参考知识」。选类目时用读者问题与素材条件核对候选路径；选模板时用封面可读性、锁定区域和可替换范围比较候选。以已提供的候选、客户档案和本轮要求为边界。\n\n## category · 选类目\n\n从有模板的候选叶子类目中选最匹配的一项。以客户的产品、学段、目标受众、学科覆盖和本轮创作要求为依据。多学科产品可选它实际覆盖的一门学科。\n\n## template · 选模板\n\n在已选类目内，比较模板的图层、图片与笔记替换规则、原笔记的表达结构，以及本张卡的创作方向。优先选择能用客户已有事实和素材完成替换、能让目标读者看懂本卡主题的版式。多卡生产时，参考此前的选用结果区分表达角度。\n\n可替换的品牌、促销、价格、日期和师资属于原笔记示例。优先选锁定内容与客户事实相容、可编辑区域能承载本轮主题的模板。具体画法服从模板能力，例如把函数图上的对照改成分步文字。即使版式都不完全贴合，也从当前候选选出最适合改编的一项。\n本次必须从 criteria 列出的实际候选中选出最匹配的一项。各项都有局限时，选择最接近客户要求且便于调整表达方式的一项。"
+              }
+            }
+          },
+          "skill": {
+            "name": "tuxu-select-template",
+            "sha256": "b594e4d11e9712fb6785db7ab94ee7be43989263efeb555e2fe59ffe65ed326b",
+            "version": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b"
+          }
+        },
+        "focus": "面向高中生家长，从一句能直接问孩子的话切入：「你算出顶点在 x＝2，那题目允许 x 取 2 吗？」用同一道高中数学示例贯穿全篇。y＝(x−2)²＋1，当 0≤x≤3 时，顶点在区间内，x＝2 时函数值取到下界 1。把条件改成 0≤x≤1，顶点就落在区间外。这个区间上图像从左往右下降，x＝1 时函数值取到下界 2。点明孩子可能已经会算顶点，却漏查了顶点能否取到。内页用同一条抛物线突出两段取值区间，标清顶点和右端点，让家长看出条件变了以后该检查哪一步。用这道自拟题示范针对性讲解，可以先请孩子说出 x 的允许范围，再对照图像解释为什么改看右端点。服务表述仅依据 huajing-spu-251 高中数学档案。正文自然写入「掌门一对一」「线上一对一」「真人直播」「居家上课」「固定一个老师」「专属授课」「针对性讲解」「定制学习安排」「学情反馈」。类目沿用唯一候选 K12教育／数学／高中，按所选模板安排页序，尾页沿用参考笔记的角色和结构。沿用本批冻结的 reader-at-a-decision 和 audit-promises，逐项核对封面、内页、正文及标签中的服务表述，并按档案检查必含词和禁用词，数学表述统一用「取到下界」。",
+        "knowledge": {
+          "tuxu-produce-content": [
+            {
+              "id": "reader-at-a-decision",
+              "revision": "e6a56ceb8a3c8ddb63519e6d4bf3949e697f9fa7cc44b81434d01552c1f255ad",
+              "title": "从读者要做的决定选题",
+              "stage": "topic",
+              "body": "读者准备做哪件事，做到哪一步需要这篇笔记？把答案写成一句能在现场问出口的话，再决定拍什么。\n\n## 从材料里找这个时刻\n在评论或客户记录里圈出一个动词，再找出阻碍这个动作的细节。如果只圈到「喜欢」「好看」，去原图找一处读者可能要判断的位置，把推测记成待验证的选题。\n## 试写一篇\n准备给书桌买收纳盒的人，站在抽屉前会问「把手和前板算不算深度？」封面拍拉开的抽屉，内页把尺子放到盒子实际能占用的位置。这一个问题就够安排两张图。\n## 自查\n把标题念给同事，让对方说出读完能做什么。如果只得到「了解收纳」，继续缩小到一个具体动作。\n\n接着用 [[topic-material-budget|现有素材]] 检查这篇能讲多远。"
+            },
+            {
+              "id": "audit-promises",
+              "revision": "c3c6ecf77102ed7fe21bfd9ef281059d42607f94e9ba63829ad78fb6f80d8536",
+              "title": "为每一处发布承诺找到依据",
+              "stage": "review",
+              "body": "把封面、标题、内页和正文摊开，圈出会改变读者预期的词。价格、服务形式、名额、时间和结果都各找一份可定位的资料。\n\n## 怎么查\n在校样边写「原句、位置、出处、适用条件」。正文写了条件，还要看封面短句删去条件后能否独立成立。找不到出处的句子先标作待确认。\n## 试核一条\n资料只写「数学课程」。封面上的「预约试听」多出一种服务形式；如果客户没有确认试听，就把画面改回已经确认的课程对象和学习内容。\n## 自查\n读者照着封面去咨询时，会期待得到什么？逐项与客户资料核对，尤其检查配图的含义与标题是不是同一种产品。\n\n如何改写见 [[show-the-step]]。"
+            }
+          ],
+          "tuxu-select-template": [
+            {
+              "id": "cover-and-title",
+              "revision": "0fe54f4addcd04ea8d2eed7a558740e28930161cc2cd0ff719c4399084952511",
+              "title": "让封面和发布标题分工",
+              "stage": "cover",
+              "body": "封面负责让读者在滑动时认出对象和问题；发布标题再补一个会影响点击判断的条件。两处合读应比任何一处单独读多得到一条信息。\n\n## 排一版\n把封面图缩到手机信息流大小，先遮住标题读主句，再露出标题看它补了什么。若两行逐字相同，把对象、场景或具体动作挪到更清楚的一处。\n## 试写一篇\n封面画拉开的抽屉和一把尺，主句写「前板算不算？」。发布标题试写「买收纳盒前，抽屉深度从哪儿量」。两句分别交代眼前的疑问和何时用得上答案。\n## 自查\n封面的对象让人认得出吗？标题新增的条件在内页哪处得到解释？\n\n可先做 [[cover-object]] 的缩略图检查。"
+            },
+            {
+              "id": "reader-at-a-decision",
+              "revision": "e6a56ceb8a3c8ddb63519e6d4bf3949e697f9fa7cc44b81434d01552c1f255ad",
+              "title": "从读者要做的决定选题",
+              "stage": "topic",
+              "body": "读者准备做哪件事，做到哪一步需要这篇笔记？把答案写成一句能在现场问出口的话，再决定拍什么。\n\n## 从材料里找这个时刻\n在评论或客户记录里圈出一个动词，再找出阻碍这个动作的细节。如果只圈到「喜欢」「好看」，去原图找一处读者可能要判断的位置，把推测记成待验证的选题。\n## 试写一篇\n准备给书桌买收纳盒的人，站在抽屉前会问「把手和前板算不算深度？」封面拍拉开的抽屉，内页把尺子放到盒子实际能占用的位置。这一个问题就够安排两张图。\n## 自查\n把标题念给同事，让对方说出读完能做什么。如果只得到「了解收纳」，继续缩小到一个具体动作。\n\n接着用 [[topic-material-budget|现有素材]] 检查这篇能讲多远。"
+            }
+          ],
+          "tuxu-render-note": [
+            {
+              "id": "lead-with-answer",
+              "revision": "3c357c63f7c2e549d0ac672f0b27a8328b890fd621bf42c00dfb65ce5e494820",
+              "title": "让正文第一段先给一个可用答案",
+              "stage": "copy",
+              "body": "先找出读者点进来最想拿走的一句话，把它放到正文开头。第二句只补理解它所必需的条件，详细演示留给图序。\n\n## 试写一段\n题目问抽屉深度从哪儿量，可以这样开头：「拉开抽屉，把尺子放在能摆收纳盒的底面上。零点贴内前壁，读到后壁为止。」下一段再解释为什么外侧拉手不计入。\n## 什么时候换写法\n故事型笔记可以先写现场，但第一段仍需交代一个读者愿意追下去的具体悬念。客户资料缺少步骤时，先交代目前能确认的范围。\n## 自查\n单独截出第一段。删去问候和背景后，读者能带走哪一个动作、判断或条件？\n\n检查承诺时对照 [[cover-and-title]]。"
+            },
+            {
+              "id": "cover-and-title",
+              "revision": "0fe54f4addcd04ea8d2eed7a558740e28930161cc2cd0ff719c4399084952511",
+              "title": "让封面和发布标题分工",
+              "stage": "cover",
+              "body": "封面负责让读者在滑动时认出对象和问题；发布标题再补一个会影响点击判断的条件。两处合读应比任何一处单独读多得到一条信息。\n\n## 排一版\n把封面图缩到手机信息流大小，先遮住标题读主句，再露出标题看它补了什么。若两行逐字相同，把对象、场景或具体动作挪到更清楚的一处。\n## 试写一篇\n封面画拉开的抽屉和一把尺，主句写「前板算不算？」。发布标题试写「买收纳盒前，抽屉深度从哪儿量」。两句分别交代眼前的疑问和何时用得上答案。\n## 自查\n封面的对象让人认得出吗？标题新增的条件在内页哪处得到解释？\n\n可先做 [[cover-object]] 的缩略图检查。"
+            },
+            {
+              "id": "matched-comparison",
+              "revision": "40f8d7afad9a249a6e4bf6e04dbc7c6629cbac80175ec6067cb6ec463d0302ca",
+              "title": "让两张对比图只回答一个问题",
+              "stage": "inner",
+              "body": "先说清两张图要比较什么，再固定视角、裁切和标注位置。读者应能指出哪一个变化支持了页上的结论。\n\n## 安排画面\n要比较摆放方式，就保持物品和空间一致；要比较两个尺寸，就提供同一把尺或同一张纸作参照。拍摄条件不同，在图边写明差异，收窄能下的结论。\n## 试做一页\n教读者给抽屉分区时，同一批文具、同一视角拍两张，分别标出取橡皮要移动哪些东西。哪一张桌面更亮，不能回答橡皮是否更容易拿。\n## 自查\n遮住「前」「后」两字，请同事指出发生变化的位置和刚才要比较的指标。\n\n排版前回看 [[topic-material-budget]]。"
+            },
+            {
+              "id": "audit-promises",
+              "revision": "c3c6ecf77102ed7fe21bfd9ef281059d42607f94e9ba63829ad78fb6f80d8536",
+              "title": "为每一处发布承诺找到依据",
+              "stage": "review",
+              "body": "把封面、标题、内页和正文摊开，圈出会改变读者预期的词。价格、服务形式、名额、时间和结果都各找一份可定位的资料。\n\n## 怎么查\n在校样边写「原句、位置、出处、适用条件」。正文写了条件，还要看封面短句删去条件后能否独立成立。找不到出处的句子先标作待确认。\n## 试核一条\n资料只写「数学课程」。封面上的「预约试听」多出一种服务形式；如果客户没有确认试听，就把画面改回已经确认的课程对象和学习内容。\n## 自查\n读者照着封面去咨询时，会期待得到什么？逐项与客户资料核对，尤其检查配图的含义与标题是不是同一种产品。\n\n如何改写见 [[show-the-step]]。"
+            }
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "stage": "needs_info",
+        "progress": "产物待复核",
+        "events": [
+          {
+            "time": "2026-11-29T07:04:35.459+00:00",
+            "stage": "queued",
+            "label": "等待执行"
+          },
+          {
+            "time": "2026-11-29T07:04:35.481+00:00",
+            "stage": "starting",
+            "label": "启动独立创作会话"
+          },
+          {
+            "time": "2026-11-29T07:04:39.647+00:00",
+            "stage": "queued",
+            "label": "已排队"
+          },
+          {
+            "time": "2026-11-29T07:04:39.661+00:00",
+            "stage": "planning",
+            "label": "选择素材模板"
+          },
+          {
+            "time": "2026-11-29T07:04:39.662+00:00",
+            "stage": "planning",
+            "label": "正在选类目"
+          },
+          {
+            "time": "2026-11-29T07:04:39.675+00:00",
+            "stage": "planning",
+            "label": "正在拟定本卡方向"
+          },
+          {
+            "time": "2026-11-29T07:04:39.682+00:00",
+            "stage": "planning",
+            "label": "制卡指令 · 开始"
+          },
+          {
+            "time": "2026-11-29T07:05:00.257+00:00",
+            "stage": "planning",
+            "label": "制卡指令 · 已返回"
+          },
+          {
+            "time": "2026-11-29T07:05:00.261+00:00",
+            "stage": "planning",
+            "label": "正在选模板"
+          },
+          {
+            "time": "2026-11-29T07:05:03.806+00:00",
+            "stage": "planning",
+            "label": "已选定模板"
+          },
+          {
+            "time": "2026-11-29T07:05:03.824+00:00",
+            "stage": "drafting",
+            "label": "撰写笔记和图层文案"
+          },
+          {
+            "time": "2026-11-29T07:05:03.835+00:00",
+            "stage": "drafting",
+            "label": "正在写标题、正文和图层文案"
+          },
+          {
+            "time": "2026-11-29T07:06:16.435+00:00",
+            "stage": "drafting",
+            "label": "定向修订第 1 轮 · 正文（命中禁用词 刷题）、L04（上限 5 字；最多 1 行）、L05（上限 4 字；最多 1 行）、L06（上限 4 字；最多 1 行）、P2.L20（上限 14 字；最多 1 行）"
+          },
+          {
+            "time": "2026-11-29T07:06:17.960+00:00",
+            "stage": "drafting",
+            "label": "修订第 1 轮校验 · 已通过 正文 / 待处理 L04、L05、L06、P2.L20"
+          },
+          {
+            "time": "2026-11-29T07:06:17.982+00:00",
+            "stage": "drafting",
+            "label": "定向修订第 2 轮 · L04（上限 5 字；最多 1 行）、L05（上限 4 字；最多 1 行）、L06（上限 4 字；最多 1 行）、P2.L20（上限 14 字；最多 1 行）"
+          },
+          {
+            "time": "2026-11-29T07:06:19.510+00:00",
+            "stage": "drafting",
+            "label": "修订第 2 轮校验 · 已通过 P2.L20 / 待处理 L04、L05、L06"
+          },
+          {
+            "time": "2026-11-29T07:06:19.528+00:00",
+            "stage": "drafting",
+            "label": "定向修订第 3 轮 · L04（上限 5 字；最多 1 行）、L05（上限 4 字；最多 1 行）、L06（上限 4 字；最多 1 行）"
+          },
+          {
+            "time": "2026-11-29T07:06:20.669+00:00",
+            "stage": "drafting",
+            "label": "修订第 3 轮校验 · 已通过 0 项 / 待处理 L04、L05、L06"
+          },
+          {
+            "time": "2026-11-29T07:06:20.690+00:00",
+            "stage": "drafting",
+            "label": "定向修订第 4 轮 · L04（上限 5 字；最多 1 行）、L05（上限 4 字；最多 1 行）、L06（上限 4 字；最多 1 行）"
+          },
+          {
+            "time": "2026-11-29T07:06:21.941+00:00",
+            "stage": "drafting",
+            "label": "修订第 4 轮校验 · 已通过 0 项 / 待处理 L04、L05、L06"
+          },
+          {
+            "time": "2026-11-29T07:06:21.954+00:00",
+            "stage": "drafting",
+            "label": "正在逐字段核对客户事实"
+          },
+          {
+            "time": "2026-11-29T07:06:22.682+00:00",
+            "stage": "drafting",
+            "label": "终稿需复核 · L04、L05、L06、L07"
+          },
+          {
+            "time": "2026-11-29T07:06:22.709+00:00",
+            "stage": "imaging",
+            "label": "制作封面"
+          },
+          {
+            "time": "2026-11-29T07:06:22.720+00:00",
+            "stage": "imaging",
+            "label": "第 1/2 页 · 正在生成"
+          },
+          {
+            "time": "2026-11-29T07:06:22.735+00:00",
+            "stage": "imaging",
+            "label": "生成封面 · 开始"
+          },
+          {
+            "time": "2026-11-29T07:07:45.292+00:00",
+            "stage": "imaging",
+            "label": "生成封面 · 已返回"
+          },
+          {
+            "time": "2026-11-29T07:07:45.295+00:00",
+            "stage": "finishing",
+            "label": "第 1/2 页 · 正在核验"
+          },
+          {
+            "time": "2026-11-29T07:07:51.546+00:00",
+            "stage": "imaging",
+            "label": "第 2/2 页 · 正在生成"
+          },
+          {
+            "time": "2026-11-29T07:09:13.237+00:00",
+            "stage": "finishing",
+            "label": "第 2/2 页 · 正在核验"
+          },
+          {
+            "time": "2026-11-29T07:09:29.040+00:00",
+            "stage": "finishing",
+            "label": "校验并保存图文"
+          },
+          {
+            "time": "2026-11-29T07:09:29.050+00:00",
+            "stage": "finishing",
+            "label": "校样回写 · 开始"
+          },
+          {
+            "time": "2026-11-29T07:09:42.291+00:00",
+            "stage": "finishing",
+            "label": "校样回写 · 已返回"
+          },
+          {
+            "time": "2026-11-29T07:09:42.294+00:00",
+            "stage": "needs_info",
+            "label": "产物待复核"
+          }
+        ],
+        "error": null,
+        "note": {
+          "title": "二次函数只改区间，孩子卡在哪？",
+          "body": "孩子原题会做，区间一改就停笔？比如 y=(x−2)²+1：\n0≤x≤4 时，顶点横坐标 x=2 在范围内，y 低至 1；\n改成 3≤x≤4，x=2 超出范围——孩子却仍代入 x=2，卡住不动。\n\n这不是粗心，是没建立「定义域约束解集」的条件反射。\n\n掌门一对一提供线上一对一真人直播，可居家上课，固定一个老师专属授课。老师结合学情诊断和定制学习安排做针对性讲解，并向家长同步学情反馈。\n\n教学示意：先问孩子「x=2 能代入吗？」→ 若答“能”，说明漏看取值范围，带他圈出不等式、标出数轴；若答“不能”，再问「范围内哪个 x 离 2 更近？」→ 引导发现端点距离关系，建立“顶点不可用时比端点”的思维路径。\n\n聚焦逻辑断点与表达规范，真人直播一对一针对性讲解，学情反馈可追溯、可复盘，居家上课由固定一个老师专属授课。",
+          "tags": [
+            "高中数学",
+            "线上一对一",
+            "掌门一对一",
+            "真人直播",
+            "居家上课",
+            "定制学习安排",
+            "学情反馈",
+            "针对性讲解",
+            "固定一个老师"
+          ]
+        },
+        "draftPreview": false,
+        "image": "/api/media/3fab6b0ccc5756da5951cf8b90c6a8af8feb60840fef91b7d9a8569784802118.png",
+        "images": [
+          "/api/media/3fab6b0ccc5756da5951cf8b90c6a8af8feb60840fef91b7d9a8569784802118.png",
+          "/api/media/355264795b976d2fc22841e67de607407434f5a27a76a8369d7819f22248efa9.png"
+        ],
+        "templateName": "高中数学 · 手写招生页与师资介绍",
+        "templateImage": "/api/media/bed86fea3b51986b3be96b50c07cbb45cde1b610209d696baf1cc9aa043830c9.png",
+        "category": [
+          "K12教育",
+          "数学",
+          "高中"
+        ],
+        "sensitive": {
+          "words": [
+            "具体分数",
+            "fen",
+            "提分",
+            "📈芬",
+            "中kao",
+            "高芬",
+            "冲前排",
+            "新k标",
+            "小升初",
+            "🏫内",
+            "冲前3",
+            "数理差生",
+            "尖子生",
+            "初阶数学",
+            "初阶物理",
+            "逆袭",
+            "班级前排",
+            "带你到三位数",
+            "初升高",
+            "幼小衔接",
+            "名列前茅",
+            "课前",
+            "课中",
+            "课后",
+            "教的📖",
+            "高f",
+            "冲进年级前三",
+            "难度拔高",
+            "学霸",
+            "弯道超车",
+            "稳步提升",
+            "讲语文",
+            "错题",
+            "短板",
+            "补强",
+            "补基础",
+            "大考",
+            "命题",
+            "考查重点",
+            "重难点",
+            "学习📈",
+            "做ti",
+            "读ti技巧",
+            "一站式伴学",
+            "丢分",
+            "基础薄弱",
+            "取得进步",
+            "刷题",
+            "抢跑",
+            "赢在起跑线",
+            "独家",
+            "出分案例",
+            "稳稳不掉队",
+            "带出过99个清北学生",
+            "最快一周",
+            "普娃逆袭",
+            "金牌",
+            "最",
+            "清华北大",
+            "保分",
+            "稳过",
+            "短期大幅提分",
+            "一次通关",
+            "速成",
+            "必进步",
+            "高效提分",
+            "大幅涨分",
+            "分数提升",
+            "排名前进",
+            "考前冲刺提分",
+            "XX分提升",
+            "3个月涨XX分",
+            "班级排名提升",
+            "升学率",
+            "提分率",
+            "通过率",
+            "别人都在补",
+            "不补习会落后",
+            "差距拉大",
+            "成绩差影响升学",
+            "孩子跟不上",
+            "成绩垫底",
+            "差等生",
+            "拖后腿",
+            "校内教学不足",
+            "家长辅导无用",
+            "学校资源稀缺",
+            "真实成绩单",
+            "录取名单",
+            "学员前后成绩对比",
+            "试卷分数",
+            "试卷批改痕迹",
+            "第一",
+            "顶尖",
+            "全网首选",
+            "百分百",
+            "根治",
+            "彻底解决",
+            "万能",
+            "独家秘方",
+            "永久有效",
+            "线下补课",
+            "集训营",
+            "寄宿辅导",
+            "免费领资料",
+            "高分宝典"
+          ],
+          "hits": [],
+          "status": "未命中",
+          "coverOCR": "全部已核验",
+          "pages": [
+            {
+              "page": 1,
+              "status": "未命中",
+              "coverOCR": "已核验"
+            },
+            {
+              "page": 2,
+              "status": "未命中",
+              "coverOCR": "已核验"
+            }
+          ]
+        },
+        "missing": [
+          {
+            "id": "L07",
+            "action": "needsInfo",
+            "reason": "费用信息缺失：客户档案未提供课时单价或总费用，‘42元/课时’为竞品数据，不可沿用；需客户提供经核实的定价方案后方可填充",
+            "page": 1
+          },
+          {
+            "id": "P2.L10",
+            "action": "needsAsset",
+            "reason": "‘毛子豪半身照’为竞品肖像，客户未提供授权教师照片；需客户提供获授权的高中数学教师正向半身照后方可替换",
+            "page": 2
+          },
+          {
+            "id": "P2.L11",
+            "action": "needsInfo",
+            "reason": "教师姓名缺失：客户档案未提供具体教师姓名及资质，仅说明‘授课老师具备985/211等高校背景及多年教学经验’；不可虚构姓名，需客户提供确认姓名后填充",
+            "page": 2
+          },
+          {
+            "id": "P2.L14",
+            "action": "needsInfo",
+            "reason": "教师姓名缺失：同P2.L11，需客户提供确认姓名",
+            "page": 2
+          },
+          {
+            "id": "P2.L15",
+            "action": "needsAsset",
+            "reason": "‘哈茹雪半身照’为竞品肖像，客户未提供授权教师照片；需客户提供获授权的高中数学教师正向半身照后方可替换",
+            "page": 2
+          },
+          {
+            "id": "P2.L16",
+            "action": "needsAsset",
+            "reason": "‘胡惠达半身照’为竞品肖像，客户未提供授权教师照片；需客户提供获授权的高中数学教师正向半身照后方可替换",
+            "page": 2
+          },
+          {
+            "id": "P2.L17",
+            "action": "needsInfo",
+            "reason": "教师姓名缺失：同P2.L11，需客户提供确认姓名",
+            "page": 2
+          }
+        ],
+        "mismatches": [],
+        "reviewIssues": [
+          {
+            "field": "L04",
+            "reason": "上限 5 字；最多 1 行"
+          },
+          {
+            "field": "L05",
+            "reason": "上限 4 字；最多 1 行"
+          },
+          {
+            "field": "L06",
+            "reason": "上限 4 字；最多 1 行"
+          },
+          {
+            "field": "L07",
+            "reason": "档案未确认 42元"
+          }
+        ],
+        "copyRevision": {
+          "round": 4,
+          "status": "checked",
+          "fields": [
+            "L04",
+            "L05",
+            "L06"
+          ],
+          "passed": [],
+          "pending": [
+            "L04",
+            "L05",
+            "L06"
+          ]
+        },
+        "layoutIssues": [],
+        "sensitiveRepair": null,
+        "templateImages": [
+          "/api/media/bed86fea3b51986b3be96b50c07cbb45cde1b610209d696baf1cc9aa043830c9.png",
+          "/api/media/0cf4c401543ef7875bfe847903a330233ffdf1a5c6386c170bdf74b50884c94c.png"
+        ],
+        "checks": {
+          "封面与文稿齐全": true,
+          "图层文字校验通过": true,
+          "无需补充资料": false,
+          "禁用词核验完成": true,
+          "文稿字段核验": false,
+          "图层排版核验": true
+        },
+        "role": "experiment",
+        "skills": [
+          {
+            "name": "tuxu-produce-content",
+            "sha256": "4751e70dae89cffe0314231593792c4818f6149c6926bb7812fda8a4d9e3d786",
+            "version": "skill-7ea918e0ace73c3b788070538b8056c8b06db0b0e1c89d6cd5d12450ebad9271",
+            "label": "skill-7ea918e0ace73c3b788070538b8056c8b06db0b0e1c89d6cd5d12450ebad9271",
+            "parent": "skill-7ea918e0ace73c3b788070538b8056c8b06db0b0e1c89d6cd5d12450ebad9271"
+          },
+          {
+            "name": "tuxu-select-template",
+            "sha256": "b594e4d11e9712fb6785db7ab94ee7be43989263efeb555e2fe59ffe65ed326b",
+            "version": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b",
+            "label": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b",
+            "parent": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b"
+          },
+          {
+            "name": "tuxu-render-note",
+            "sha256": "38b871b0c0089798b924145fac865f5917f45ec647db020050753d12ed0dbfce",
+            "version": "skill-57d930036fb26c218b950c186340d7366d2b464942b190ce27099f14d37a1289",
+            "label": "skill-57d930036fb26c218b950c186340d7366d2b464942b190ce27099f14d37a1289",
+            "parent": "skill-57d930036fb26c218b950c186340d7366d2b464942b190ce27099f14d37a1289"
+          }
+        ],
+        "modelConfig": {
+          "id": "config-dc71e4191cfe5e4670968e6ebc629acbe790bb26541cdee0e9e6226729ef5c99",
+          "number": 4,
+          "provider": "bailian",
+          "model": "qwen-plus"
+        },
+        "sessionId": "01a2261e-b38f-7632-96ea-5c1e76778d2e",
+        "drawId": "40aef330-b66e-40ad-a6a1-c076deea30a5",
+        "categorySelection": {
+          "provider": "唯一候选，直接选用",
+          "choice": "C001",
+          "options": {
+            "C001": "K12教育 / 数学 / 高中"
+          },
+          "path": [
+            "K12教育",
+            "数学",
+            "高中"
+          ],
+          "skill": {
+            "name": "tuxu-select-template",
+            "sha256": "b594e4d11e9712fb6785db7ab94ee7be43989263efeb555e2fe59ffe65ed326b",
+            "version": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b"
+          }
+        },
+        "selection": {
+          "provider": "七牛 Jev",
+          "requestId": "chatdecisions-6b88ddef3b7444c99e49a6a74c272256",
+          "model": "typesafe/jev-1.14",
+          "choice": "T001",
+          "probabilities": {
+            "T001": 0.35,
+            "T002": 0.29,
+            "T003": 0.14,
+            "T004": 0.22
+          },
+          "confidence": 0.13,
+          "options": {
+            "T001": "高中数学 · 手写招生页与师资介绍",
+            "T002": "跟着1对1学15天❗拿下高中数学（省心版）",
+            "T003": "名师带学🚀每周2小时轻松搞定高中数学❗",
+            "T004": "网格纸 · 三行主张与活动日期"
+          },
+          "input": {
+            "model": "jev-1.14",
+            "state": {
+              "参考知识": [
+                {
+                  "id": "cover-and-title",
+                  "revision": "0fe54f4addcd04ea8d2eed7a558740e28930161cc2cd0ff719c4399084952511",
+                  "title": "让封面和发布标题分工",
+                  "stage": "cover",
+                  "body": "封面负责让读者在滑动时认出对象和问题；发布标题再补一个会影响点击判断的条件。两处合读应比任何一处单独读多得到一条信息。\n\n## 排一版\n把封面图缩到手机信息流大小，先遮住标题读主句，再露出标题看它补了什么。若两行逐字相同，把对象、场景或具体动作挪到更清楚的一处。\n## 试写一篇\n封面画拉开的抽屉和一把尺，主句写「前板算不算？」。发布标题试写「买收纳盒前，抽屉深度从哪儿量」。两句分别交代眼前的疑问和何时用得上答案。\n## 自查\n封面的对象让人认得出吗？标题新增的条件在内页哪处得到解释？\n\n可先做 [[cover-object]] 的缩略图检查。"
+                },
+                {
+                  "id": "reader-at-a-decision",
+                  "revision": "e6a56ceb8a3c8ddb63519e6d4bf3949e697f9fa7cc44b81434d01552c1f255ad",
+                  "title": "从读者要做的决定选题",
+                  "stage": "topic",
+                  "body": "读者准备做哪件事，做到哪一步需要这篇笔记？把答案写成一句能在现场问出口的话，再决定拍什么。\n\n## 从材料里找这个时刻\n在评论或客户记录里圈出一个动词，再找出阻碍这个动作的细节。如果只圈到「喜欢」「好看」，去原图找一处读者可能要判断的位置，把推测记成待验证的选题。\n## 试写一篇\n准备给书桌买收纳盒的人，站在抽屉前会问「把手和前板算不算深度？」封面拍拉开的抽屉，内页把尺子放到盒子实际能占用的位置。这一个问题就够安排两张图。\n## 自查\n把标题念给同事，让对方说出读完能做什么。如果只得到「了解收纳」，继续缩小到一个具体动作。\n\n接着用 [[topic-material-budget|现有素材]] 检查这篇能讲多远。"
+                }
+              ],
+              "customer": {
+                "name": "掌门一对一线上真人全科1对1在线直播辅导",
+                "product": "掌门一对一线上真人全科1对1在线直播辅导",
+                "category": "K12教育",
+                "sub": "多学科 / 高中",
+                "facts": {
+                  "产品描述": "面向高一至高三学生的线上真人全科1对1直播辅导，由固定授课老师结合学习规划师提供定制学习安排、针对性讲解和学情反馈。",
+                  "目标受众": "付费决策者为32岁以上家长，关注孩子高中阶段学科薄弱、偏科、学习规划不足、线下补习不便、缺少过程反馈等问题；服务对象重点为高一、高二、高三在读高中生，尤其适合需要居家线上学习、希望针对性查漏补缺、希望固定老师长期跟进的家庭。",
+                  "核心卖点": "覆盖高中数学、语文、英语、物理、化学、生物、地理等可投学科，适配高一、高二、高三不同学习阶段需求\n授课老师具备985/211等高校背景及多年教学经验，熟悉高中教材体系与学生常见思维卡点\n线上真人直播1对1，固定一个老师专属授课，围绕个人薄弱点做针对性讲解与纠正\n上课前通过学情诊断定位知识漏洞、方法问题和思维盲区，并生成定制学习安排\n模块化拆解教学，侧重逻辑、模型和解题思维，减少机械练习\n覆盖高一衔接、高二查漏、高三阶段复习规划等不同学习阶段需求\n16年团队1对1教学经验，授课老师+学习规划师双师伴学\n形成规划、授课、复盘、答疑、家长反馈的学习闭环，减少问题堆积\n配套专属学科学习资料，结合定制作业、完成跟进、批改答疑，让学习过程可视化\n通过VIP沟通群向家长同步学情反馈，便于家长了解孩子学习过程\n线上居家上课，时间更灵活，不用通勤接送，缺课内容可回看复习\n配套手写板、直播界面和教辅资料，增强线上互动与书写演示体验"
+                }
+              },
+              "candidates": {
+                "T001": {
+                  "name": "高中数学 · 手写招生页与师资介绍",
+                  "title": "高中数学差生救星🔥猿辅导网课负责到出分！",
+                  "rules": {
+                    "cover": "保留手写便签的留白、行距和批注形式。将招收对象改成客户档案明确的学习问题。课时、费用、效果及报名条件需要客户资料支持，资料缺失时改用可核实的课程安排。",
+                    "note": "@标题 点明高中数学的具体学习问题。@正文 从学生困惑切入，说明客户档案证实的教学方式与师资，和第二页的信息对应。价格、成绩、优惠、限定资格均须有客户资料依据。@标签 采用真实学段、科目与服务类型。"
+                  },
+                  "layers": [
+                    {
+                      "id": "BG",
+                      "kind": "background",
+                      "text": "背景",
+                      "replaceable": false,
+                      "customerField": null
+                    },
+                    {
+                      "id": "L01",
+                      "kind": "text",
+                      "text": "*仅面向全国普通高校统一招生",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L02",
+                      "kind": "text",
+                      "text": "*仅面向32岁以上家长",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L03",
+                      "kind": "text",
+                      "text": "Date: 11.13",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L04",
+                      "kind": "text",
+                      "text": "收数学差生",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L05",
+                      "kind": "text",
+                      "text": "收基础差",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L06",
+                      "kind": "text",
+                      "text": "收底子薄",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L07",
+                      "kind": "text",
+                      "text": "42元/课时",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L08",
+                      "kind": "text",
+                      "text": "逆袭尖子生！",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L09",
+                      "kind": "image",
+                      "text": "蓝色手绘波浪下划线",
+                      "replaceable": false,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L10",
+                      "kind": "image",
+                      "text": "双手交叠的圆脸简笔画",
+                      "replaceable": false,
+                      "customerField": ""
+                    }
+                  ],
+                  "pages": [
+                    {
+                      "page": 1,
+                      "imageRule": "保留手写便签的留白、行距和批注形式。将招收对象改成客户档案明确的学习问题。课时、费用、效果及报名条件需要客户资料支持，资料缺失时改用可核实的课程安排。",
+                      "layers": [
+                        {
+                          "id": "L01",
+                          "kind": "text",
+                          "text": "*仅面向全国普通高校统一招生",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L02",
+                          "kind": "text",
+                          "text": "*仅面向32岁以上家长",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L03",
+                          "kind": "text",
+                          "text": "Date: 11.13",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L04",
+                          "kind": "text",
+                          "text": "收数学差生",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L05",
+                          "kind": "text",
+                          "text": "收基础差",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L06",
+                          "kind": "text",
+                          "text": "收底子薄",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L07",
+                          "kind": "text",
+                          "text": "42元/课时",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L08",
+                          "kind": "text",
+                          "text": "逆袭尖子生！",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L09",
+                          "kind": "image",
+                          "text": "蓝色手绘波浪下划线",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L10",
+                          "kind": "image",
+                          "text": "双手交叠的圆脸简笔画",
+                          "replaceable": false
+                        }
+                      ]
+                    },
+                    {
+                      "page": 2,
+                      "imageRule": "沿用分行师资介绍的版式，用客户已确认的教学服务、教师资料与获授权的配图替换原品牌、肖像、姓名、院校及履历。无对应教师资料时可改为教学环节说明，配图缺失则标记待补。底部行动提示只使用真实可用的服务。",
+                      "layers": [
+                        {
+                          "id": "L01",
+                          "kind": "text",
+                          "text": "*仅面向全国普通高校统一招生",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L02",
+                          "kind": "text",
+                          "text": "*仅面向32岁以上家长",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L03",
+                          "kind": "text",
+                          "text": "猿辅导高中数学名师带学",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L04",
+                          "kind": "image",
+                          "text": "绿色对勾图标",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L05",
+                          "kind": "text",
+                          "text": "直击考点",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L06",
+                          "kind": "image",
+                          "text": "绿色对勾图标",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L07",
+                          "kind": "text",
+                          "text": "精准提升",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L08",
+                          "kind": "image",
+                          "text": "绿色对勾图标",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L09",
+                          "kind": "text",
+                          "text": "双师伴学",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L10",
+                          "kind": "image",
+                          "text": "毛子豪半身照",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L11",
+                          "kind": "text",
+                          "text": "毛\n子\n豪",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L12",
+                          "kind": "text",
+                          "text": "经验：7年教学经验，方法独到实战派\n实力：清华大学数学系科班毕业\n特色：对数学教学充满热情，经验丰富\n风格：擅长各种难题的漂亮处理",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L13",
+                          "kind": "text",
+                          "text": "经验：9年教学，注重课堂逻辑\n专业：北京大学毕业，熟知解题痛点、易错点\n特色：贯穿解题背景、答题技巧等多年积淀\n风格：活泼幽默，关注学生听课状态",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L14",
+                          "kind": "text",
+                          "text": "哈\n茹\n雪",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L15",
+                          "kind": "image",
+                          "text": "哈茹雪半身照",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L16",
+                          "kind": "image",
+                          "text": "胡惠达半身照",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L17",
+                          "kind": "text",
+                          "text": "胡\n惠\n达",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L18",
+                          "kind": "text",
+                          "text": "经验：9年教学经验，新浪特约分析嘉宾\n专业：北京大学毕业\n实力：重基础，解题想尽不跳步，方法模型技\n巧大招样样拿手\n风格：轻松有趣，体系清晰，阶梯式提升",
+                          "replaceable": true
+                        },
+                        {
+                          "id": "L19",
+                          "kind": "image",
+                          "text": "黄色向下箭头",
+                          "replaceable": false
+                        },
+                        {
+                          "id": "L20",
+                          "kind": "text",
+                          "text": "点击【立即咨询】领取0元试听",
+                          "replaceable": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "T002": {
+                  "name": "跟着1对1学15天❗拿下高中数学（省心版）",
+                  "title": "跟着1对1学15天❗拿下高中数学（省心版）",
+                  "rules": {
+                    "cover": "保持背景、构图和固定元素。按客户档案替换已勾选的图层，沿用原字的字号、颜色和对齐方式。",
+                    "note": "@标题 延续参考标题的句式和切入角度。\n@正文 沿用参考笔记的段落结构，产品、价格和效果只引用客户已确认的资料。\n@标签 按客户的学段、学科和实际服务选择。"
+                  },
+                  "layers": [
+                    {
+                      "id": "BG",
+                      "kind": "background",
+                      "text": "背景",
+                      "replaceable": false,
+                      "customerField": null
+                    },
+                    {
+                      "id": "L01",
+                      "kind": "text",
+                      "text": "假期规划",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L02",
+                      "kind": "text",
+                      "text": "高中数学",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L03",
+                      "kind": "text",
+                      "text": "✅（每天2小时省心版）",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L04",
+                      "kind": "text",
+                      "text": "一对一网课\n真的出分",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L05",
+                      "kind": "text",
+                      "text": "第一天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L06",
+                      "kind": "text",
+                      "text": "第二天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L07",
+                      "kind": "text",
+                      "text": "第三天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L08",
+                      "kind": "text",
+                      "text": "集合",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L09",
+                      "kind": "text",
+                      "text": "函数",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L10",
+                      "kind": "text",
+                      "text": "导数及其\n应用",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L11",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L12",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L13",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L14",
+                      "kind": "text",
+                      "text": "第四天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L15",
+                      "kind": "text",
+                      "text": "第五天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L16",
+                      "kind": "text",
+                      "text": "第六天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L17",
+                      "kind": "text",
+                      "text": "第七天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L18",
+                      "kind": "text",
+                      "text": "第八天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L19",
+                      "kind": "text",
+                      "text": "第九天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L20",
+                      "kind": "text",
+                      "text": "三角\n函数",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L21",
+                      "kind": "text",
+                      "text": "解三\n角形",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L22",
+                      "kind": "text",
+                      "text": "平面\n向量",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L23",
+                      "kind": "text",
+                      "text": "数列",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L24",
+                      "kind": "text",
+                      "text": "不等式",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L25",
+                      "kind": "text",
+                      "text": "立体\n几何",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L26",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L27",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L28",
+                      "kind": "text",
+                      "text": "时长：1.5h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L29",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L30",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L31",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L32",
+                      "kind": "text",
+                      "text": "第十天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L33",
+                      "kind": "text",
+                      "text": "第十一天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L34",
+                      "kind": "text",
+                      "text": "第十二天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L35",
+                      "kind": "text",
+                      "text": "第十三天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L36",
+                      "kind": "text",
+                      "text": "第十四天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L37",
+                      "kind": "text",
+                      "text": "第十五天",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L38",
+                      "kind": "text",
+                      "text": "立体\n几何",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L39",
+                      "kind": "text",
+                      "text": "圆锥曲线\n与方程",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L40",
+                      "kind": "text",
+                      "text": "统计",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L41",
+                      "kind": "text",
+                      "text": "概率",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L42",
+                      "kind": "text",
+                      "text": "推理与\n证明",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L43",
+                      "kind": "text",
+                      "text": "复数",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L44",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L45",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L46",
+                      "kind": "text",
+                      "text": "时长：1.5h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L47",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L48",
+                      "kind": "text",
+                      "text": "时长：2h",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L49",
+                      "kind": "text",
+                      "text": "时长：1.5h",
+                      "replaceable": true,
+                      "customerField": ""
+                    }
+                  ]
+                },
+                "T003": {
+                  "name": "名师带学🚀每周2小时轻松搞定高中数学❗",
+                  "title": "名师带学🚀每周2小时轻松搞定高中数学❗",
+                  "rules": {
+                    "cover": "保持背景、构图和固定元素。按客户档案替换已勾选的图层，沿用原字的字号、颜色和对齐方式。",
+                    "note": "@标题 延续参考标题的句式和切入角度。\n@正文 沿用参考笔记的段落结构，产品、价格和效果只引用客户已确认的资料。\n@标签 按客户的学段、学科和实际服务选择。"
+                  },
+                  "layers": [
+                    {
+                      "id": "BG",
+                      "kind": "background",
+                      "text": "背景",
+                      "replaceable": false,
+                      "customerField": null
+                    },
+                    {
+                      "id": "L01",
+                      "kind": "text",
+                      "text": "高一数学春季课程大纲",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L02",
+                      "kind": "text",
+                      "text": "2026·高一数学寒春",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L03",
+                      "kind": "text",
+                      "text": "课程大纲",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L04",
+                      "kind": "text",
+                      "text": "2026·高一数学寒春课程大纲",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L05",
+                      "kind": "text",
+                      "text": "高一数学寒春课程大纲",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L06",
+                      "kind": "text",
+                      "text": "北大名师-傅博宇",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L07",
+                      "kind": "text",
+                      "text": "名师伴学，答疑督导",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L08",
+                      "kind": "text",
+                      "text": "摆脱迷茫，帮助学情诊断",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L09",
+                      "kind": "text",
+                      "text": "主讲全程陪伴，及时反馈答疑",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L10",
+                      "kind": "text",
+                      "text": "根据实际情况，合理定制计划",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L11",
+                      "kind": "text",
+                      "text": "[立即咨询] 领取试听名额",
+                      "replaceable": true,
+                      "customerField": ""
+                    }
+                  ]
+                },
+                "T004": {
+                  "name": "网格纸 · 三行主张与活动日期",
+                  "title": "说几个反直觉的事，我就是机构辞职的老师",
+                  "rules": {
+                    "cover": "@L01【跳过机构】、@L02【直接找老师】、@L03【真的便宜！】分别承载三句短主张。按客户已确认的卖点换字，保留首行红字、次行黑字、末行黄底强调，以及原有行距和对齐。\n@L04【活动从今日到2025年12月1日】只填写本次活动的真实截止日期，缺少日期时标记待补。网格纸背景固定。",
+                    "note": "@标题 沿用从业者讲反直觉经验的切入角度。\n@正文 保留原文分段讲观点、解释原因的结构。师资、课时、价格与服务细节须来自当前客户档案。\n@标签 选择与客户实际学科、学段和授课形式相符的标签。"
+                  },
+                  "layers": [
+                    {
+                      "id": "BG",
+                      "kind": "background",
+                      "text": "背景",
+                      "replaceable": false,
+                      "customerField": null
+                    },
+                    {
+                      "id": "L01",
+                      "kind": "text",
+                      "text": "跳过机构",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L02",
+                      "kind": "text",
+                      "text": "直接找老师",
+                      "replaceable": true,
+                      "customerField": "服务方式"
+                    },
+                    {
+                      "id": "L03",
+                      "kind": "text",
+                      "text": "真的便宜！",
+                      "replaceable": true,
+                      "customerField": ""
+                    },
+                    {
+                      "id": "L04",
+                      "kind": "text",
+                      "text": "活动从今日到2025年12月1日",
+                      "replaceable": true,
+                      "customerField": "活动截止日期"
+                    }
+                  ]
+                }
+              },
+              "direction": "客户 huajing-spu-251。采用本批唯一候选类目 K12教育 / 数学 / 高中。面向看到孩子原题会做、区间一改就停笔的高中生家长，回答「孩子卡在哪一步，老师会怎么讲？」沿用本批冻结的 reader-at-a-decision 与 audit-promises，分别落实家长能问出口的问题和逐处服务事实核验。封面可用「二次函数只改区间，孩子卡在哪？」用同一道示意题并排对照 y=(x−2)²+1，问给定范围内 y 可以取到的最低值。0≤x≤4 时，顶点的横坐标 2 在范围内，取 x=2 得 y=1。改成 3≤x≤4 时，x=2 超出范围，给定范围内离 2 最近的是 x=3，此时 y=2。配图沿用同一抛物线，分别加粗两个区间对应的曲线段并标出取值点。用孩子仍代 x=2 的示意步骤说明，卡点可能在于漏看取值范围，也可能在于知道顶点超出范围却不会选端点。讲解示例先请孩子说出「2 能代入吗」和「范围内哪个 x 离 2 更近」，再依回答分别讲区间限制或平方项与距离的关系。将这一过程写成教学示意，服务仅引用档案支持的学情诊断、定制学习安排、固定教师授课、针对性讲解和家长学情反馈。正文可自然写入「掌门一对一提供线上一对一真人直播，可居家上课，固定一个老师专属授课。老师结合学情诊断和定制学习安排做针对性讲解，并向家长同步学情反馈。」下游按所选模板层级适配题目对照和讲解步骤，尾页沿用参考笔记的结构。逐字核对九个必含词，并检查标题、正文、标签和全部图中文字的禁用词，数学术语统一用「最低值」以外的表达「y 能取到的下界」或直接写「y 低至多少」，发布稿采用「y 低至多少」。",
+              "editorBrief": "给高中生家长做一篇小红书图文。用一道二次函数条件改变的例子讲清孩子为什么卡住，以及线上一对一如何针对性讲解。仅写客户档案可证实的服务，满足必含词和禁用词要求。",
+              "previousChoices": []
+            },
+            "questions": {
+              "template": {
+                "type": "choice",
+                "criteria": {
+                  "T001": "高中数学 · 手写招生页与师资介绍",
+                  "T002": "跟着1对1学15天❗拿下高中数学（省心版）",
+                  "T003": "名师带学🚀每周2小时轻松搞定高中数学❗",
+                  "T004": "网格纸 · 三行主张与活动日期"
+                },
+                "instructions": "# Jev 素材选模\n\n读取 Jev state 中本轮的「参考知识」。选类目时用读者问题与素材条件核对候选路径；选模板时用封面可读性、锁定区域和可替换范围比较候选。以已提供的候选、客户档案和本轮要求为边界。\n\n## category · 选类目\n\n从有模板的候选叶子类目中选最匹配的一项。以客户的产品、学段、目标受众、学科覆盖和本轮创作要求为依据。多学科产品可选它实际覆盖的一门学科。\n\n## template · 选模板\n\n在已选类目内，比较模板的图层、图片与笔记替换规则、原笔记的表达结构，以及本张卡的创作方向。优先选择能用客户已有事实和素材完成替换、能让目标读者看懂本卡主题的版式。多卡生产时，参考此前的选用结果区分表达角度。\n\n可替换的品牌、促销、价格、日期和师资属于原笔记示例。优先选锁定内容与客户事实相容、可编辑区域能承载本轮主题的模板。具体画法服从模板能力，例如把函数图上的对照改成分步文字。即使版式都不完全贴合，也从当前候选选出最适合改编的一项。\n本次必须从 criteria 列出的实际候选中选出最匹配的一项。各项都有局限时，选择最接近客户要求且便于调整表达方式的一项。"
+              }
+            }
+          },
+          "skill": {
+            "name": "tuxu-select-template",
+            "sha256": "b594e4d11e9712fb6785db7ab94ee7be43989263efeb555e2fe59ffe65ed326b",
+            "version": "skill-37bb04216503acf26f8d81cd3b418f2a5b066ccbef2421a5033adc02df79695b"
+          }
+        },
+        "focus": "客户 huajing-spu-251。采用本批唯一候选类目 K12教育 / 数学 / 高中。面向看到孩子原题会做、区间一改就停笔的高中生家长，回答「孩子卡在哪一步，老师会怎么讲？」沿用本批冻结的 reader-at-a-decision 与 audit-promises，分别落实家长能问出口的问题和逐处服务事实核验。封面可用「二次函数只改区间，孩子卡在哪？」用同一道示意题并排对照 y=(x−2)²+1，问给定范围内 y 可以取到的最低值。0≤x≤4 时，顶点的横坐标 2 在范围内，取 x=2 得 y=1。改成 3≤x≤4 时，x=2 超出范围，给定范围内离 2 最近的是 x=3，此时 y=2。配图沿用同一抛物线，分别加粗两个区间对应的曲线段并标出取值点。用孩子仍代 x=2 的示意步骤说明，卡点可能在于漏看取值范围，也可能在于知道顶点超出范围却不会选端点。讲解示例先请孩子说出「2 能代入吗」和「范围内哪个 x 离 2 更近」，再依回答分别讲区间限制或平方项与距离的关系。将这一过程写成教学示意，服务仅引用档案支持的学情诊断、定制学习安排、固定教师授课、针对性讲解和家长学情反馈。正文可自然写入「掌门一对一提供线上一对一真人直播，可居家上课，固定一个老师专属授课。老师结合学情诊断和定制学习安排做针对性讲解，并向家长同步学情反馈。」下游按所选模板层级适配题目对照和讲解步骤，尾页沿用参考笔记的结构。逐字核对九个必含词，并检查标题、正文、标签和全部图中文字的禁用词，数学术语统一用「最低值」以外的表达「y 能取到的下界」或直接写「y 低至多少」，发布稿采用「y 低至多少」。",
+        "knowledge": {
+          "tuxu-produce-content": [
+            {
+              "id": "reader-at-a-decision",
+              "revision": "e6a56ceb8a3c8ddb63519e6d4bf3949e697f9fa7cc44b81434d01552c1f255ad",
+              "title": "从读者要做的决定选题",
+              "stage": "topic",
+              "body": "读者准备做哪件事，做到哪一步需要这篇笔记？把答案写成一句能在现场问出口的话，再决定拍什么。\n\n## 从材料里找这个时刻\n在评论或客户记录里圈出一个动词，再找出阻碍这个动作的细节。如果只圈到「喜欢」「好看」，去原图找一处读者可能要判断的位置，把推测记成待验证的选题。\n## 试写一篇\n准备给书桌买收纳盒的人，站在抽屉前会问「把手和前板算不算深度？」封面拍拉开的抽屉，内页把尺子放到盒子实际能占用的位置。这一个问题就够安排两张图。\n## 自查\n把标题念给同事，让对方说出读完能做什么。如果只得到「了解收纳」，继续缩小到一个具体动作。\n\n接着用 [[topic-material-budget|现有素材]] 检查这篇能讲多远。"
+            },
+            {
+              "id": "audit-promises",
+              "revision": "c3c6ecf77102ed7fe21bfd9ef281059d42607f94e9ba63829ad78fb6f80d8536",
+              "title": "为每一处发布承诺找到依据",
+              "stage": "review",
+              "body": "把封面、标题、内页和正文摊开，圈出会改变读者预期的词。价格、服务形式、名额、时间和结果都各找一份可定位的资料。\n\n## 怎么查\n在校样边写「原句、位置、出处、适用条件」。正文写了条件，还要看封面短句删去条件后能否独立成立。找不到出处的句子先标作待确认。\n## 试核一条\n资料只写「数学课程」。封面上的「预约试听」多出一种服务形式；如果客户没有确认试听，就把画面改回已经确认的课程对象和学习内容。\n## 自查\n读者照着封面去咨询时，会期待得到什么？逐项与客户资料核对，尤其检查配图的含义与标题是不是同一种产品。\n\n如何改写见 [[show-the-step]]。"
+            }
+          ],
+          "tuxu-select-template": [
+            {
+              "id": "cover-and-title",
+              "revision": "0fe54f4addcd04ea8d2eed7a558740e28930161cc2cd0ff719c4399084952511",
+              "title": "让封面和发布标题分工",
+              "stage": "cover",
+              "body": "封面负责让读者在滑动时认出对象和问题；发布标题再补一个会影响点击判断的条件。两处合读应比任何一处单独读多得到一条信息。\n\n## 排一版\n把封面图缩到手机信息流大小，先遮住标题读主句，再露出标题看它补了什么。若两行逐字相同，把对象、场景或具体动作挪到更清楚的一处。\n## 试写一篇\n封面画拉开的抽屉和一把尺，主句写「前板算不算？」。发布标题试写「买收纳盒前，抽屉深度从哪儿量」。两句分别交代眼前的疑问和何时用得上答案。\n## 自查\n封面的对象让人认得出吗？标题新增的条件在内页哪处得到解释？\n\n可先做 [[cover-object]] 的缩略图检查。"
+            },
+            {
+              "id": "reader-at-a-decision",
+              "revision": "e6a56ceb8a3c8ddb63519e6d4bf3949e697f9fa7cc44b81434d01552c1f255ad",
+              "title": "从读者要做的决定选题",
+              "stage": "topic",
+              "body": "读者准备做哪件事，做到哪一步需要这篇笔记？把答案写成一句能在现场问出口的话，再决定拍什么。\n\n## 从材料里找这个时刻\n在评论或客户记录里圈出一个动词，再找出阻碍这个动作的细节。如果只圈到「喜欢」「好看」，去原图找一处读者可能要判断的位置，把推测记成待验证的选题。\n## 试写一篇\n准备给书桌买收纳盒的人，站在抽屉前会问「把手和前板算不算深度？」封面拍拉开的抽屉，内页把尺子放到盒子实际能占用的位置。这一个问题就够安排两张图。\n## 自查\n把标题念给同事，让对方说出读完能做什么。如果只得到「了解收纳」，继续缩小到一个具体动作。\n\n接着用 [[topic-material-budget|现有素材]] 检查这篇能讲多远。"
+            }
+          ],
+          "tuxu-render-note": [
+            {
+              "id": "lead-with-answer",
+              "revision": "3c357c63f7c2e549d0ac672f0b27a8328b890fd621bf42c00dfb65ce5e494820",
+              "title": "让正文第一段先给一个可用答案",
+              "stage": "copy",
+              "body": "先找出读者点进来最想拿走的一句话，把它放到正文开头。第二句只补理解它所必需的条件，详细演示留给图序。\n\n## 试写一段\n题目问抽屉深度从哪儿量，可以这样开头：「拉开抽屉，把尺子放在能摆收纳盒的底面上。零点贴内前壁，读到后壁为止。」下一段再解释为什么外侧拉手不计入。\n## 什么时候换写法\n故事型笔记可以先写现场，但第一段仍需交代一个读者愿意追下去的具体悬念。客户资料缺少步骤时，先交代目前能确认的范围。\n## 自查\n单独截出第一段。删去问候和背景后，读者能带走哪一个动作、判断或条件？\n\n检查承诺时对照 [[cover-and-title]]。"
+            },
+            {
+              "id": "cover-and-title",
+              "revision": "0fe54f4addcd04ea8d2eed7a558740e28930161cc2cd0ff719c4399084952511",
+              "title": "让封面和发布标题分工",
+              "stage": "cover",
+              "body": "封面负责让读者在滑动时认出对象和问题；发布标题再补一个会影响点击判断的条件。两处合读应比任何一处单独读多得到一条信息。\n\n## 排一版\n把封面图缩到手机信息流大小，先遮住标题读主句，再露出标题看它补了什么。若两行逐字相同，把对象、场景或具体动作挪到更清楚的一处。\n## 试写一篇\n封面画拉开的抽屉和一把尺，主句写「前板算不算？」。发布标题试写「买收纳盒前，抽屉深度从哪儿量」。两句分别交代眼前的疑问和何时用得上答案。\n## 自查\n封面的对象让人认得出吗？标题新增的条件在内页哪处得到解释？\n\n可先做 [[cover-object]] 的缩略图检查。"
+            },
+            {
+              "id": "matched-comparison",
+              "revision": "40f8d7afad9a249a6e4bf6e04dbc7c6629cbac80175ec6067cb6ec463d0302ca",
+              "title": "让两张对比图只回答一个问题",
+              "stage": "inner",
+              "body": "先说清两张图要比较什么，再固定视角、裁切和标注位置。读者应能指出哪一个变化支持了页上的结论。\n\n## 安排画面\n要比较摆放方式，就保持物品和空间一致；要比较两个尺寸，就提供同一把尺或同一张纸作参照。拍摄条件不同，在图边写明差异，收窄能下的结论。\n## 试做一页\n教读者给抽屉分区时，同一批文具、同一视角拍两张，分别标出取橡皮要移动哪些东西。哪一张桌面更亮，不能回答橡皮是否更容易拿。\n## 自查\n遮住「前」「后」两字，请同事指出发生变化的位置和刚才要比较的指标。\n\n排版前回看 [[topic-material-budget]]。"
+            },
+            {
+              "id": "audit-promises",
+              "revision": "c3c6ecf77102ed7fe21bfd9ef281059d42607f94e9ba63829ad78fb6f80d8536",
+              "title": "为每一处发布承诺找到依据",
+              "stage": "review",
+              "body": "把封面、标题、内页和正文摊开，圈出会改变读者预期的词。价格、服务形式、名额、时间和结果都各找一份可定位的资料。\n\n## 怎么查\n在校样边写「原句、位置、出处、适用条件」。正文写了条件，还要看封面短句删去条件后能否独立成立。找不到出处的句子先标作待确认。\n## 试核一条\n资料只写「数学课程」。封面上的「预约试听」多出一种服务形式；如果客户没有确认试听，就把画面改回已经确认的课程对象和学习内容。\n## 自查\n读者照着封面去咨询时，会期待得到什么？逐项与客户资料核对，尤其检查配图的含义与标题是不是同一种产品。\n\n如何改写见 [[show-the-step]]。"
+            }
+          ]
+        }
+      }
+    ],
+    "case": {
+      "id": "pc-20eb0f0f1b428881eb80b2f40deb9aef",
+      "type": "content",
+      "title": "掌门一对一 · 高中数学条件变式",
+      "created": "2026-11-29T05:03:38.466+00:00",
+      "source": "掌门一对一线上真人全科1对1在线直播辅导",
+      "audience": "付费决策者为32岁以上家长，关注孩子高中阶段学科薄弱、偏科、学习规划不足、线下补习不便、缺少过程反馈等问题；服务对象重点为高一、高二、高三在读高中生，尤其适合需要居家线上学习、希望针对性查漏补缺、希望固定老师长期跟进的家庭。",
+      "category": [
+        "K12教育",
+        "多学科",
+        "高中"
+      ],
+      "brief": "给高中生家长做一篇小红书图文。用一道二次函数条件改变的例子讲清孩子为什么卡住，以及线上一对一如何针对性讲解。仅写客户档案可证实的服务，满足必含词和禁用词要求。",
+      "template": null,
+      "cover": null,
+      "page": null,
+      "pages": [],
+      "customer": {
+        "id": "huajing-spu-251",
+        "name": "掌门一对一线上真人全科1对1在线直播辅导",
+        "product": "掌门一对一线上真人全科1对1在线直播辅导",
+        "category": "K12教育",
+        "sub": "多学科 / 高中",
+        "categoryPath": [
+          "K12教育",
+          "多学科",
+          "高中"
+        ],
+        "source": "http://47.97.193.54/studio/spu-detail/251",
+        "sourceSystem": "画境",
+        "sourceId": "251",
+        "sourceTitle": "掌门一对一线上真人全科1对1在线直播辅导",
+        "sourceNoteId": "",
+        "facts": {
+          "SPU 编码": "onboarding-74572",
+          "产品名称": "掌门一对一线上真人全科1对1在线直播辅导",
+          "画境品类": "k12",
+          "产品描述": "面向高一至高三学生的线上真人全科1对1直播辅导，由固定授课老师结合学习规划师提供定制学习安排、针对性讲解和学情反馈。",
+          "核心卖点": "覆盖高中数学、语文、英语、物理、化学、生物、地理等可投学科，适配高一、高二、高三不同学习阶段需求\n授课老师具备985/211等高校背景及多年教学经验，熟悉高中教材体系与学生常见思维卡点\n线上真人直播1对1，固定一个老师专属授课，围绕个人薄弱点做针对性讲解与纠正\n上课前通过学情诊断定位知识漏洞、方法问题和思维盲区，并生成定制学习安排\n模块化拆解教学，侧重逻辑、模型和解题思维，减少机械练习\n覆盖高一衔接、高二查漏、高三阶段复习规划等不同学习阶段需求\n16年团队1对1教学经验，授课老师+学习规划师双师伴学\n形成规划、授课、复盘、答疑、家长反馈的学习闭环，减少问题堆积\n配套专属学科学习资料，结合定制作业、完成跟进、批改答疑，让学习过程可视化\n通过VIP沟通群向家长同步学情反馈，便于家长了解孩子学习过程\n线上居家上课，时间更灵活，不用通勤接送，缺课内容可回看复习\n配套手写板、直播界面和教辅资料，增强线上互动与书写演示体验",
+          "用户痛点": "学生盲目大量练习、死记硬背，投入时间多但没有形成有效学习方法\n学生只会套公式，题型变化时缺少分析路径和举一反三能力\n知识点碎片化、不成体系，遇到综合题容易无从下手\n考试节奏慢、步骤表达不规范、容易粗心，影响答题完整度\n新高一阶段学习方式转换明显，初中记忆型方法不适应高中逻辑型学习\n假期或居家学习自律不足，无人监督时容易学几天停几天\n家长不了解高中学科内容，也没时间长期盯学习过程和纠偏\n线下大班或线下通勤不便，个性化不足，家长担心试错成本高且看不到过程反馈",
+          "目标受众": "付费决策者为32岁以上家长，关注孩子高中阶段学科薄弱、偏科、学习规划不足、线下补习不便、缺少过程反馈等问题；服务对象重点为高一、高二、高三在读高中生，尤其适合需要居家线上学习、希望针对性查漏补缺、希望固定老师长期跟进的家庭。",
+          "禁用词": "具体分数\nfen\n提分\n📈芬\n中kao\n高芬\n冲前排\n新k标\n小升初\n🏫内\n冲前3\n数理差生\n尖子生\n初阶数学\n初阶物理\n逆袭\n班级前排\n带你到三位数\n初升高\n幼小衔接\n名列前茅\n课前\n课中\n课后\n教的📖\n高f\n冲进年级前三\n难度拔高\n学霸\n弯道超车\n稳步提升\n讲语文\n错题\n短板\n补强\n补基础\n大考\n命题\n考查重点\n重难点\n学习📈\n做ti\n读ti技巧\n一站式伴学\n丢分\n基础薄弱\n取得进步\n刷题\n抢跑\n赢在起跑线\n独家\n出分案例\n稳稳不掉队\n带出过99个清北学生\n最快一周\n普娃逆袭\n金牌\n最\n清华北大\n保分\n稳过\n短期大幅提分\n一次通关\n速成\n必进步\n高效提分\n大幅涨分\n分数提升\n排名前进\n考前冲刺提分\nXX分提升\n3个月涨XX分\n班级排名提升\n升学率\n提分率\n通过率\n别人都在补\n不补习会落后\n差距拉大\n成绩差影响升学\n孩子跟不上\n成绩垫底\n差等生\n拖后腿\n校内教学不足\n家长辅导无用\n学校资源稀缺\n真实成绩单\n录取名单\n学员前后成绩对比\n试卷分数\n试卷批改痕迹\n第一\n顶尖\n全网首选\n百分百\n根治\n彻底解决\n万能\n独家秘方\n永久有效\n线下补课\n集训营\n寄宿辅导\n免费领资料\n高分宝典",
+          "必含词": "掌门一对一\n线上一对一\n真人直播\n居家上课\n定制学习安排\n学情反馈\n专属授课\n针对性讲解\n固定一个老师",
+          "配图尾页要求（一键复刻）": "跟随爆款（默认：末页角色照抄参考笔记结构）"
+        },
+        "sourceFields": [
+          {
+            "field": "SPU 编码",
+            "placeholder": "请输入SPU编码",
+            "value": "onboarding-74572"
+          },
+          {
+            "field": "产品名称",
+            "placeholder": "请输入产品名称",
+            "value": "掌门一对一线上真人全科1对1在线直播辅导"
+          },
+          {
+            "field": "画境品类",
+            "placeholder": "例如：护肤品、食品、电子产品",
+            "value": "k12"
+          },
+          {
+            "field": "产品描述",
+            "placeholder": "产品简要描述",
+            "value": "面向高一至高三学生的线上真人全科1对1直播辅导，由固定授课老师结合学习规划师提供定制学习安排、针对性讲解和学情反馈。"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "覆盖高中数学、语文、英语、物理、化学、生物、地理等可投学科，适配高一、高二、高三不同学习阶段需求"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "授课老师具备985/211等高校背景及多年教学经验，熟悉高中教材体系与学生常见思维卡点"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "线上真人直播1对1，固定一个老师专属授课，围绕个人薄弱点做针对性讲解与纠正"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "上课前通过学情诊断定位知识漏洞、方法问题和思维盲区，并生成定制学习安排"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "模块化拆解教学，侧重逻辑、模型和解题思维，减少机械练习"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "覆盖高一衔接、高二查漏、高三阶段复习规划等不同学习阶段需求"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "16年团队1对1教学经验，授课老师+学习规划师双师伴学"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "形成规划、授课、复盘、答疑、家长反馈的学习闭环，减少问题堆积"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "配套专属学科学习资料，结合定制作业、完成跟进、批改答疑，让学习过程可视化"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "通过VIP沟通群向家长同步学情反馈，便于家长了解孩子学习过程"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "线上居家上课，时间更灵活，不用通勤接送，缺课内容可回看复习"
+          },
+          {
+            "field": "核心卖点",
+            "placeholder": "输入一个卖点",
+            "value": "配套手写板、直播界面和教辅资料，增强线上互动与书写演示体验"
+          },
+          {
+            "field": "用户痛点",
+            "placeholder": "输入一个痛点",
+            "value": "学生盲目大量练习、死记硬背，投入时间多但没有形成有效学习方法"
+          },
+          {
+            "field": "用户痛点",
+            "placeholder": "输入一个痛点",
+            "value": "学生只会套公式，题型变化时缺少分析路径和举一反三能力"
+          },
+          {
+            "field": "用户痛点",
+            "placeholder": "输入一个痛点",
+            "value": "知识点碎片化、不成体系，遇到综合题容易无从下手"
+          },
+          {
+            "field": "用户痛点",
+            "placeholder": "输入一个痛点",
+            "value": "考试节奏慢、步骤表达不规范、容易粗心，影响答题完整度"
+          },
+          {
+            "field": "用户痛点",
+            "placeholder": "输入一个痛点",
+            "value": "新高一阶段学习方式转换明显，初中记忆型方法不适应高中逻辑型学习"
+          },
+          {
+            "field": "用户痛点",
+            "placeholder": "输入一个痛点",
+            "value": "假期或居家学习自律不足，无人监督时容易学几天停几天"
+          },
+          {
+            "field": "用户痛点",
+            "placeholder": "输入一个痛点",
+            "value": "家长不了解高中学科内容，也没时间长期盯学习过程和纠偏"
+          },
+          {
+            "field": "用户痛点",
+            "placeholder": "输入一个痛点",
+            "value": "线下大班或线下通勤不便，个性化不足，家长担心试错成本高且看不到过程反馈"
+          },
+          {
+            "field": "目标受众",
+            "placeholder": "描述目标受众特征，如：25-35岁女性，关注护肤保养",
+            "value": "付费决策者为32岁以上家长，关注孩子高中阶段学科薄弱、偏科、学习规划不足、线下补习不便、缺少过程反馈等问题；服务对象重点为高一、高二、高三在读高中生，尤其适合需要居家线上学习、希望针对性查漏补缺、希望固定老师长期跟进的家庭。"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "具体分数"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "fen"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "提分"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "📈芬"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "中kao"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "高芬"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "冲前排"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "新k标"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "小升初"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "🏫内"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "冲前3"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "数理差生"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "尖子生"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "初阶数学"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "初阶物理"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "逆袭"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "班级前排"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "带你到三位数"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "初升高"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "幼小衔接"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "名列前茅"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "课前"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "课中"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "课后"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "教的📖"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "高f"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "冲进年级前三"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "难度拔高"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "学霸"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "弯道超车"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "稳步提升"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "讲语文"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "错题"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "短板"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "补强"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "补基础"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "大考"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "命题"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "考查重点"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "重难点"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "学习📈"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "做ti"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "读ti技巧"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "一站式伴学"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "丢分"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "基础薄弱"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "取得进步"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "刷题"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "抢跑"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "赢在起跑线"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "独家"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "出分案例"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "稳稳不掉队"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "带出过99个清北学生"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "最快一周"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "普娃逆袭"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "金牌"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "最"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "清华北大"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "保分"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "稳过"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "短期大幅提分"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "一次通关"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "速成"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "必进步"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "高效提分"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "大幅涨分"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "分数提升"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "排名前进"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "考前冲刺提分"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "XX分提升"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "3个月涨XX分"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "班级排名提升"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "升学率"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "提分率"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "通过率"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "别人都在补"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "不补习会落后"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "差距拉大"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "成绩差影响升学"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "孩子跟不上"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "成绩垫底"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "差等生"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "拖后腿"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "校内教学不足"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "家长辅导无用"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "学校资源稀缺"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "真实成绩单"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "录取名单"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "学员前后成绩对比"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "试卷分数"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "试卷批改痕迹"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "第一"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "顶尖"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "全网首选"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "百分百"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "根治"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "彻底解决"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "万能"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "独家秘方"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "永久有效"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "线下补课"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "集训营"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "寄宿辅导"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "免费领资料"
+          },
+          {
+            "field": "禁用词",
+            "placeholder": "输入一个禁用词",
+            "value": "高分宝典"
+          },
+          {
+            "field": "必含词",
+            "placeholder": "输入一个必含词",
+            "value": "掌门一对一"
+          },
+          {
+            "field": "必含词",
+            "placeholder": "输入一个必含词",
+            "value": "线上一对一"
+          },
+          {
+            "field": "必含词",
+            "placeholder": "输入一个必含词",
+            "value": "真人直播"
+          },
+          {
+            "field": "必含词",
+            "placeholder": "输入一个必含词",
+            "value": "居家上课"
+          },
+          {
+            "field": "必含词",
+            "placeholder": "输入一个必含词",
+            "value": "定制学习安排"
+          },
+          {
+            "field": "必含词",
+            "placeholder": "输入一个必含词",
+            "value": "学情反馈"
+          },
+          {
+            "field": "必含词",
+            "placeholder": "输入一个必含词",
+            "value": "专属授课"
+          },
+          {
+            "field": "必含词",
+            "placeholder": "输入一个必含词",
+            "value": "针对性讲解"
+          },
+          {
+            "field": "必含词",
+            "placeholder": "输入一个必含词",
+            "value": "固定一个老师"
+          },
+          {
+            "field": "配图尾页要求（一键复刻）",
+            "placeholder": "",
+            "value": "跟随爆款（默认：末页角色照抄参考笔记结构）"
+          }
+        ],
+        "assets": {},
+        "detailRevision": 1,
+        "importedAt": "2026-11-28T15:21:55.984+00:00"
+      },
+      "templateId": null
+    }
+  }
+]

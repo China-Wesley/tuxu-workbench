@@ -1,0 +1,33 @@
+{
+  "schema": "claude-obsidian.transaction.v1",
+  "operation_id": "xhs-opt-9386ee2a19d33c3b5b283c523d961bc8",
+  "operation_type": "ingest",
+  "expected_hashes": {
+    ".raw/xhs/src-opt-9386ee2a19d33c3b5b283c523d961bc8.md": null,
+    "wiki/meta/xhs-sources/src-opt-9386ee2a19d33c3b5b283c523d961bc8.json": null,
+    "wiki/xhs/review/audit-promises.md": "c3c6ecf77102ed7fe21bfd9ef281059d42607f94e9ba63829ad78fb6f80d8536",
+    "wiki/xhs/review/feedback-to-one-change.md": "750e8bbc7d836a5dd2739b63f3bc92d41f7299f7ab29b2a8e311ccaa7993a2f4"
+  },
+  "writes": [
+    {
+      "path": ".raw/xhs/src-opt-9386ee2a19d33c3b5b283c523d961bc8.md",
+      "mode": "create",
+      "content": "评测记录 pr-20e81646-a10d-4841-82d8-5897bd1f8e54\n跟着掌门一对一学15天❗高中数学（省心版）\n\n评测记录 pr-20e81646-a10d-4841-82d8-5897bd1f8e54\ntags · B"
+    },
+    {
+      "path": "wiki/meta/xhs-sources/src-opt-9386ee2a19d33c3b5b283c523d961bc8.json",
+      "mode": "create",
+      "content": "{\n  \"id\": \"src-opt-9386ee2a19d33c3b5b283c523d961bc8\",\n  \"title\": \"内容评测归因反馈\",\n  \"locator\": \"归因任务 opt-9386ee2a19d33c3b5b283c523d961bc8\",\n  \"source_type\": \"operator_review\",\n  \"material\": \"评测记录 pr-20e81646-a10d-4841-82d8-5897bd1f8e54\\n跟着掌门一对一学15天❗高中数学（省心版）\\n\\n评测记录 pr-20e81646-a10d-4841-82d8-5897bd1f8e54\\ntags · B\",\n  \"run_ids\": [\n    \"pr-20e81646-a10d-4841-82d8-5897bd1f8e54\"\n  ]\n}"
+    },
+    {
+      "path": "wiki/xhs/review/audit-promises.md",
+      "mode": "replace",
+      "content": "---\nid: \"audit-promises\"\ntype: \"concept\"\ntitle: \"为每一处发布承诺找到依据\"\npublish_to: \"xhs\"\nstatus: \"active\"\nstage: \"review\"\ntags: [\"复核\", \"产品\", \"价格\", \"课程\", \"服务\", \"承诺\"]\nevidence: [\"EDIT-PROOF\", \"DB-WRITING\", \"src-opt-9386ee2a19d33c3b5b283c523d961bc8\"]\n---\n把封面、标题、内页和正文摊开，圈出会改变读者预期的词。价格、服务形式、名额、时间和结果都各找一份可定位的资料。\n\n## 怎么查\n在校样边写「原句、位置、出处、适用条件」。正文写了条件，还要看封面短句删去条件后能否独立成立。把模板原有的表格、角标、人物照片、姓名和替换后的文字一并圈出，检查它们组合起来会让读者以为是谁在提供什么服务。价格、周期、截止日和报名资格分别找出处，目标受众画像只能支持选题和表达角度。人物介绍逐项核对身份、履历及配图授权。缺少依据的内容可改成已确认的事实或从导出图中移除，必要信息缺失时标待确认。\n## 试核一条\n资料只写「数学课程」。封面上的「预约试听」多出一种服务形式；如果客户没有确认试听，就把画面改回已经确认的课程对象和学习内容。\n## 自查\n读者照着封面去咨询时，会期待得到什么？逐项与客户资料核对，尤其检查配图的含义与标题是不是同一种产品。\n\n如何改写见 [[show-the-step]]。\n"
+    },
+    {
+      "path": "wiki/xhs/review/feedback-to-one-change.md",
+      "mode": "replace",
+      "content": "---\nid: \"feedback-to-one-change\"\ntype: \"concept\"\ntitle: \"把一句采纳理由转成一次可验证的修改\"\npublish_to: \"xhs\"\nstatus: \"active\"\nstage: \"review\"\ntags: [\"盲评\", \"反馈\", \"页位\", \"版本\", \"对照\"]\nevidence: [\"EDIT-REVIEW\", \"TRIAL-BRIEF-01\", \"src-opt-9386ee2a19d33c3b5b283c523d961bc8\"]\n---\n写修改要求时同时记下页位、可见细节和下一轮要看的结果。先确定问题落在封面、标题、正文还是标签，再冻结用来比较的材料。\n\n## 试改一个要求\n若评语是「标题区像贴了块纸」，记录对应卡位和接缝位置。下一轮沿用同一模板和客户资料，只调整替换区与周围底色的衔接。评审看新旧图时，对两侧提出同一个问题。\n## 怎样解读票\n分别记录整体选择及封面、标题、正文、标签的选择，保留对应成品、票数和分母。逐项对照实际差异，并把评语定位到页位或原句。只有投票时，将可见差异记为待验证线索。需要判断某项改动是否影响选择时，固定档案、模板和其他内容，只改待验证的一处。发布验收结果另行记录。\n## 自查\n让另一位编辑只看修改要求和原件。对方能指出下一批成图上具体要查哪里吗？\n\n若要接入投放数据，再读 [[read-delivery-data]]。\n"
+    }
+  ]
+}

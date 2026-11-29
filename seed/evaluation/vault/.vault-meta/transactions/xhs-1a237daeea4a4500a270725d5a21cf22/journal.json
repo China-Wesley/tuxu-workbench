@@ -1,0 +1,56 @@
+{
+  "applied": [
+    ".raw/xhs/src-69f3cca1534b4833a8b241d1596ec44d.md",
+    "wiki/meta/xhs-sources/src-69f3cca1534b4833a8b241d1596ec44d.json",
+    "wiki/xhs/inner/drawer-depth-measurement.md",
+    "wiki/xhs/xhs-playbook.md"
+  ],
+  "approval_sha256": "88cb5929bda445eb4bc90b19562f6a09e951ced6089a2cd60ad98f48f92ebc9a",
+  "completed_epoch": 1795873936.587181,
+  "created_epoch": 1795873936.579614,
+  "expanded_bundle_sha256": "2a09c6349fb2010aff5a0eaaec18c03454b4b2103ce9ea7548f819d1e30a8c6b",
+  "in_flight": null,
+  "input_bundle_sha256": "2a09c6349fb2010aff5a0eaaec18c03454b4b2103ce9ea7548f819d1e30a8c6b",
+  "operation_id": "xhs-1a237daeea4a4500a270725d5a21cf22",
+  "operation_type": "ingest",
+  "schema": "claude-obsidian.transaction-journal.v1",
+  "state": "complete",
+  "writes": [
+    {
+      "backup": "0000.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "a5bc72a4e5c68941868a0a32e753d38f4adca42809c1c9bac8c65a941e3beef5",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": ".raw/xhs/src-69f3cca1534b4833a8b241d1596ec44d.md"
+    },
+    {
+      "backup": "0001.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "e592bdf6c9e3192d3aa2bda61b21cbc9508e36ee879350da5cdd039140e72407",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/meta/xhs-sources/src-69f3cca1534b4833a8b241d1596ec44d.json"
+    },
+    {
+      "backup": "0002.original",
+      "mode": "create",
+      "new_mode": 384,
+      "new_sha256": "b1fc1dcadf5f3c48da91d8b470eb8dfc1fc7341c2676c36f84f9bd7636eb5a0d",
+      "original_mode": null,
+      "original_sha256": null,
+      "path": "wiki/xhs/inner/drawer-depth-measurement.md"
+    },
+    {
+      "backup": "0003.original",
+      "mode": "replace",
+      "new_mode": 420,
+      "new_sha256": "3d86d78330b3b8d4ea71f6b168d6bad2d8329d550c84e0cecf3e29a96489fd76",
+      "original_mode": 420,
+      "original_sha256": "2ddb38900d4ac06761cfc2a8a44bec7b379c80105a4e85b28e4224655734a716",
+      "path": "wiki/xhs/xhs-playbook.md"
+    }
+  ]
+}

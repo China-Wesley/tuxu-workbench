@@ -1,0 +1,20 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "platform": "xhs",
+    "sourceTitle": "书桌收纳先量哪两处",
+    "sourceContent": "自编合成测试用例。抽屉可用深度从前沿量到后壁，隔层净高度从底板量到上沿。",
+    "sourceImageUrls": [
+      "https://example.invalid/desk/1.png",
+      "https://example.invalid/desk/2.png"
+    ],
+    "comments": [
+      {
+        "nickname": "示例读者",
+        "content": "隔层高度从哪里开始量？",
+        "likeCount": 2
+      }
+    ]
+  }
+}

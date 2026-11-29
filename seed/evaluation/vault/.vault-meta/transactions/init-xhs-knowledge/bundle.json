@@ -1,0 +1,107 @@
+{
+  "expected_hashes": {
+    ".claude-obsidian.json": null,
+    ".gitignore": null,
+    ".obsidian/app.json": null,
+    ".obsidian/appearance.json": null,
+    ".obsidian/graph.json": null,
+    ".obsidian/snippets/vault-colors.css": null,
+    ".raw/.manifest.json": null,
+    "inbox/.gitkeep": null,
+    "wiki/hot.md": null,
+    "wiki/index.md": null,
+    "wiki/log.md": null,
+    "wiki/meta/ledgers/claim-ledger.json": null,
+    "wiki/meta/ledgers/source-ledger.json": null,
+    "wiki/overview.md": null
+  },
+  "operation_id": "init-xhs-knowledge",
+  "operation_type": "setup",
+  "schema": "claude-obsidian.transaction.v1",
+  "writes": [
+    {
+      "content": "{\n  \"legacy_raw\": \".raw\",\n  \"role\": \"vault\",\n  \"schema\": \"claude-obsidian.workspace.v1\",\n  \"source_inbox\": \"inbox\",\n  \"vault\": \".\"\n}\n",
+      "mode": "create",
+      "path": ".claude-obsidian.json",
+      "sha256": "5701c6910dcdb39cd0494769e6e8e2814cbb01cf2bc5c29d2b40fcf5094e1453"
+    },
+    {
+      "content": "# Vault-local runtime and recovery state may contain note text or source URLs.\n.vault-meta/\n\n# Local MCP launch configuration may contain commands or credentials. Share a\n# reviewed `.mcp.example.json` instead of committing the live file.\n.mcp.json\n\n# Obsidian and operating-system session state.\n.obsidian/workspace*.json\n.trash/\n.DS_Store\nThumbs.db\n",
+      "mode": "create",
+      "path": ".gitignore",
+      "sha256": "0d62dd96ce7a511d2f0154b6373b7a0bfc74b7985c2342af9357751b9fba42dd"
+    },
+    {
+      "content": "{\n  \"newLinkFormat\": \"absolute\",\n  \"userIgnoreFilters\": [\n    \".raw/\",\n    \".vault-meta/\"\n  ]\n}\n",
+      "mode": "create",
+      "path": ".obsidian/app.json",
+      "sha256": "98d4091972008418f3be54fd91d5f3ff43bb6c056543d6fa303f5a2e4413e10a"
+    },
+    {
+      "content": "{\n  \"enabledCssSnippets\": [\n    \"vault-colors\"\n  ]\n}\n",
+      "mode": "create",
+      "path": ".obsidian/appearance.json",
+      "sha256": "d0bd766999b3bb8d45bdb5997916d82c51123c295599ff6a5db39ba40618bd7a"
+    },
+    {
+      "content": "{\n  \"search\": \"path:wiki\",\n  \"showAttachments\": false,\n  \"showArrow\": true,\n  \"showOrphans\": false\n}\n",
+      "mode": "create",
+      "path": ".obsidian/graph.json",
+      "sha256": "574d00b8e5c2e16724678023c50a85e727af9067839f8612c55958e525f90c99"
+    },
+    {
+      "content": "/* Minimal, local-only color tokens for the generated vault. */\n:root {\n  --claude-obsidian-knowledge: #4fc1ff;\n  --claude-obsidian-source: #6a9955;\n  --claude-obsidian-entity: #c586c0;\n  --claude-obsidian-meta: #569cd6;\n}\n\n.nav-folder-title[data-path=\"wiki\"],\n.nav-folder-title[data-path^=\"wiki/meta\"] {\n  color: var(--claude-obsidian-meta);\n}\n\n.nav-folder-title[data-path^=\"wiki/concepts\"] {\n  color: var(--claude-obsidian-knowledge);\n}\n\n.nav-folder-title[data-path^=\"wiki/sources\"] {\n  color: var(--claude-obsidian-source);\n}\n\n.nav-folder-title[data-path^=\"wiki/entities\"] {\n  color: var(--claude-obsidian-entity);\n}\n",
+      "mode": "create",
+      "path": ".obsidian/snippets/vault-colors.css",
+      "sha256": "908fd97fabd94e989cc979605bb7b17b4da33c409e4846fd701780aea53107fd"
+    },
+    {
+      "content": "{\n  \"address_map\": {},\n  \"description\": \"Ingest delta tracker. Source payloads are create-only.\",\n  \"sources\": {},\n  \"version\": 1\n}\n",
+      "mode": "create",
+      "path": ".raw/.manifest.json",
+      "sha256": "3061feca9f7973930654de66ebf3bb0959e23783f0129ce899634c91e2c050fb"
+    },
+    {
+      "content": "\n",
+      "mode": "create",
+      "path": "inbox/.gitkeep",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "content": "---\ntype: meta\ntitle: Hot Cache\nstatus: developing\ncreated: 2026-11-28\nupdated: 2026-11-28\ntags:\n  - meta\n  - hot-cache\n---\n\n# Recent Context\n\nNavigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[log|Operation history]]\n\n## Last Updated\n\nVault initialized. No knowledge operations have completed yet.\n\n## Key Recent Facts\n\n- No facts recorded.\n\n## Recent Changes\n\n- Created the vault foundation.\n\n## Active Threads\n\n- Add a source to `inbox/`, then ingest it.\n",
+      "mode": "create",
+      "path": "wiki/hot.md",
+      "sha256": "8d2eab689edd42d0062ab7aa5b245abbf434a6bafcbeac74d73522a9743e7235"
+    },
+    {
+      "content": "---\ntype: meta\ntitle: Wiki Index\nstatus: evergreen\ncreated: 2026-11-28\nupdated: 2026-11-28\ntags:\n  - meta\n  - index\n---\n\n# Wiki Index\n\nThis catalog is updated by completed knowledge operations.\n\nStart with [[overview|Vault overview]]. See [[hot|Recent context]] and\n[[log|Operation history]] for completed work.\n\n## Sources\n\n- No sources indexed yet.\n\n## Concepts\n\n- No concepts indexed yet.\n\n## Entities\n\n- No entities indexed yet.\n\n## Questions\n\n- No questions indexed yet.\n",
+      "mode": "create",
+      "path": "wiki/index.md",
+      "sha256": "a7b189ede5e8b0704aa806eba591eae89137c589d85c15cd003689f7cb4a32e5"
+    },
+    {
+      "content": "---\ntype: meta\ntitle: Wiki Log\nstatus: evergreen\ncreated: 2026-11-28\nupdated: 2026-11-28\ntags:\n  - meta\n  - log\n---\n\n# Wiki Log\n\nNewest completed operations appear first.\n\nNavigation: [[index|Wiki index]] · [[overview|Vault overview]] · [[hot|Recent context]]\n",
+      "mode": "create",
+      "path": "wiki/log.md",
+      "sha256": "485ae96dfff1e8b86b9dbae4864f682f2fd806a003d56abc245dfb1483f1710d"
+    },
+    {
+      "content": "{\n  \"claims\": {},\n  \"generated_at\": \"2026-11-28T13:24:00Z\",\n  \"schema\": \"claude-obsidian.claim-ledger.v1\"\n}\n",
+      "mode": "create",
+      "path": "wiki/meta/ledgers/claim-ledger.json",
+      "sha256": "13a54525691a19c810658321e646a3cc406e090969984e1f5bcbe384ebe23ef2"
+    },
+    {
+      "content": "{\n  \"generated_at\": \"2026-11-28T13:24:00Z\",\n  \"schema\": \"claude-obsidian.source-ledger.v1\",\n  \"sources\": {}\n}\n",
+      "mode": "create",
+      "path": "wiki/meta/ledgers/source-ledger.json",
+      "sha256": "44522d5b887d6289a00c201918ae6e2a1677719189d558d1afccf700216e0f45"
+    },
+    {
+      "content": "---\ntype: overview\ntitle: Vault Overview\nstatus: developing\ncreated: 2026-11-28\nupdated: 2026-11-28\ntags:\n  - overview\n---\n\n# Vault Overview\n\nThis local-first vault compounds source-backed knowledge over time.\n\nUse [[index|Wiki index]] to find knowledge, [[hot|Recent context]] to resume\nwork, and [[log|Operation history]] to review completed operations.\n",
+      "mode": "create",
+      "path": "wiki/overview.md",
+      "sha256": "d30da09d01a7aefeb8bbf816a3b09505fcc7e711a4b98a57f7321e88f1e31471"
+    }
+  ]
+}
